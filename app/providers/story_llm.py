@@ -12,6 +12,7 @@ class OllamaStoryProvider:
         self.model = model
         self.threads = threads
         self.last_metrics = {}
+        self.narration_adapter_calls = 0
 
     def generate(self, prompt: str) -> str:
         try:

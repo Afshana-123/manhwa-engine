@@ -21,7 +21,7 @@ resources:
   workers: 2
   min_free_mib: 1024
 llm:
-  provider: ollama
+  provider: disabled
   base_url: http://127.0.0.1:11434
 tts_provider: disabled
 storage_provider: local

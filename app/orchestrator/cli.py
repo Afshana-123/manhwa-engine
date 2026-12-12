@@ -1,3 +1,4 @@
+import argparse
 from pathlib import Path
 
 
@@ -8,12 +9,14 @@ def add_production_commands(commands):
     parser.add_argument("--episode-name", default="Episode")
     parser.add_argument("--duration", default="2m")
     parser.add_argument("--narrator-voice", default="bm_fable")
-    parser.add_argument("--llm-provider", choices=("ollama", "extractive"), default="ollama")
+    parser.add_argument("--llm-provider", choices=("ollama", "extractive"), default=argparse.SUPPRESS)
     parser.add_argument("--llm-model")
     parser.add_argument("--tts-provider", choices=("kokoro", "windows"), default="kokoro")
     parser.add_argument("--model-directory", default="models/kokoro")
     parser.add_argument("--music", type=Path)
     parser.add_argument("--reviewed-narration", type=Path)
+    parser.add_argument("--stop-after-narration", action="store_true",
+                        help="Generate and validate narration, then stop before TTS and rendering")
     for name in ("status", "resume", "report"):
         command = commands.add_parser(name)
         command.add_argument("--project", type=int, required=True)

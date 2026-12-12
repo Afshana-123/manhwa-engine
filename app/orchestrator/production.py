@@ -11,7 +11,7 @@ from sqlalchemy.orm import Session
 from app.database.models import Episode, Job, Stage
 from app.engines.processing import process
 from app.engines.rendering import render
-from app.engines.script import build_script
+from app.engines.script import build_script, validate_narration
 from app.engines.slideshow import compose_timeline
 from app.engines.source.importer import prepare, run_import, write_json
 from app.engines.source.safety import digest
@@ -108,6 +108,7 @@ def _run(runtime, job_id, workspace, root, options, checkpoints):
             "PROCESSING": (process, ("reading_direction",)),
             "ANALYZING": (analyze, ("llm_provider", "llm_model")),
             "SCRIPTING": (build_script, ("narrator_voice", "tts_provider", "llm_provider", "llm_model")),
+            "VALIDATING_NARRATION": (validate_narration, ()),
             "GENERATING_VOICES": (generate_voice, ("tts_provider", "model_directory")),
             "COMPOSING_SLIDESHOW": (compose_timeline, ()),
             "MIXING_AUDIO": (subtitles, ()),
@@ -140,26 +141,38 @@ def _run(runtime, job_id, workspace, root, options, checkpoints):
         return result
 
     try:
-        processed = stage("PROCESSING", lambda directory: process(workspace, output=directory))
+        processed = stage("PROCESSING", lambda directory: process(
+            workspace, direction=options.get("reading_direction", "ltr"), output=directory
+        ))
         provider = None
-        if options.get("llm_provider", "ollama") == "ollama":
+        if options.get("llm_provider", runtime.settings.llm.provider) == "ollama":
             provider = OllamaStoryProvider(
                 str(runtime.settings.llm.base_url),
                 options.get("llm_model") or runtime.settings.llm.model or "qwen3-vl:2b-instruct",
                 runtime.settings.resources.workers,
             )
         story = stage("ANALYZING", lambda directory: analyze(processed, directory, provider))
-        narration_provider = provider or OllamaStoryProvider(
-            str(runtime.settings.llm.base_url),
-            options.get("llm_model") or runtime.settings.llm.model or "qwen3-vl:2b-instruct",
-            runtime.settings.resources.workers,
-        )
+        narration_provider = provider
         reviewed_path = options.get("reviewed_narration")
         reviewed = json.loads(Path(reviewed_path).read_text(encoding="utf-8")) if reviewed_path else None
         script = stage("SCRIPTING", lambda directory: build_script(
             story, directory, options.get("narrator_voice", "bm_fable"),
             options.get("tts_provider", "kokoro"), narration_provider, reviewed
         ), inputs=reviewed)
+        manifest = json.loads((workspace / "metadata/manifest.json").read_text(encoding="utf-8"))
+        expected_pages = [page["page_index"] for page in manifest["pages"]
+                          if page.get("validation_status") == "valid" and not page.get("is_duplicate")]
+        validation = stage("VALIDATING_NARRATION", lambda _directory: validate_narration(
+            story, script, expected_pages
+        ), inputs={"script": script.get("quality"), "pages": expected_pages})
+        if options.get("stop_after_narration"):
+            state(runtime, job_id, "REVIEW_REQUIRED")
+            script_file = next(root.glob("scripting_*/final_script.json"), None)
+            return {
+                "status": "NARRATION_READY_REVIEW", "job_id": job_id,
+                "validation": validation,
+                "script": str(script_file) if script_file else None,
+            }
         if options.get("tts_provider") == "windows":
             tts = WindowsSpeechProvider()
             model_version = tts.version

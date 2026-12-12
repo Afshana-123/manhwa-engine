@@ -93,16 +93,30 @@ def process(workspace: Path, ocr=None, direction: str = "ltr", output: Path | No
             page_panels.append(panel)
         for index, region in enumerate(regions, 1):
             center = np.asarray(region["polygon"]).mean(axis=0)
-            matches = [p["panel_id"] for p in page_panels
+            matching_panels = [p for p in page_panels
                        if p["bounds"][0] <= center[0] <= p["bounds"][2]
                        and p["bounds"][1] <= center[1] <= p["bounds"][3]]
+            matches = [p["panel_id"] for p in matching_panels]
+            polygon = region["polygon"]
+            xs, ys = [point[0] for point in polygon], [point[1] for point in polygon]
             text.append({
                 **region, "text_id": f"{page['page_id']}_text_{index:03}",
                 "source_page": page["page_index"], "panel_ids": matches,
+                "panel_number": next((n for n, panel in enumerate(page_panels, 1)
+                                       if panel["panel_id"] in matches), None),
+                "bounds": [round(min(xs)), round(min(ys)), round(max(xs)), round(max(ys))],
                 "kind": "unresolved", "review_required": len(matches) != 1 or region["confidence"] < 0.8,
             })
         order.append({"source_page": page["page_index"], "panels": [p["panel_id"] for p in page_panels],
                       "review_required": review, "direction": direction})
+    text.sort(key=lambda region: (
+        region["source_page"], region["panel_number"] or 0,
+        min(point[1] for point in region["polygon"]),
+        -min(point[0] for point in region["polygon"]) if direction == "rtl"
+        else min(point[0] for point in region["polygon"]), region["text_id"],
+    ))
+    for index, region in enumerate(text, 1):
+        region["reading_order_index"] = index
     report = {"pages": len(order), "panels": len(panels), "text_regions": len(text),
               "review_pages": sum(p["review_required"] for p in order),
               "duration_seconds": time.perf_counter() - started}
