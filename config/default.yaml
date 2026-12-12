@@ -1,0 +1,27 @@
+paths:
+  projects: projects
+  exports: exports
+  cache: cache
+  logs: logs
+  database: projects/engine.sqlite3
+render:
+  width: 1920
+  height: 1080
+  fps: 30
+  video_codec: h264
+  audio_codec: aac
+audio:
+  sample_rate: 48000
+  music_gain_db: -18
+logging:
+  level: INFO
+  max_bytes: 5000000
+  backups: 3
+resources:
+  workers: 2
+  min_free_mib: 1024
+llm:
+  provider: ollama
+  base_url: http://127.0.0.1:11434
+tts_provider: disabled
+storage_provider: local
