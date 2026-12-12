@@ -1,0 +1,206 @@
+[
+  {
+    "scene_id": "scene_0001",
+    "event_ids": [
+      "event_0001"
+    ],
+    "source_pages": [
+      1
+    ],
+    "panel_ids": [
+      "page_000001_panel_001"
+    ]
+  },
+  {
+    "scene_id": "scene_0002",
+    "event_ids": [
+      "event_0002"
+    ],
+    "source_pages": [
+      1
+    ],
+    "panel_ids": [
+      "page_000001_panel_002"
+    ]
+  },
+  {
+    "scene_id": "scene_0003",
+    "event_ids": [
+      "event_0003"
+    ],
+    "source_pages": [
+      2
+    ],
+    "panel_ids": [
+      "page_000002_panel_001"
+    ]
+  },
+  {
+    "scene_id": "scene_0004",
+    "event_ids": [
+      "event_0004"
+    ],
+    "source_pages": [
+      2
+    ],
+    "panel_ids": [
+      "page_000002_panel_002"
+    ]
+  },
+  {
+    "scene_id": "scene_0005",
+    "event_ids": [
+      "event_0005"
+    ],
+    "source_pages": [
+      3
+    ],
+    "panel_ids": [
+      "page_000003_panel_001"
+    ]
+  },
+  {
+    "scene_id": "scene_0006",
+    "event_ids": [
+      "event_0006"
+    ],
+    "source_pages": [
+      3
+    ],
+    "panel_ids": [
+      "page_000003_panel_002"
+    ]
+  },
+  {
+    "scene_id": "scene_0007",
+    "event_ids": [
+      "event_0007"
+    ],
+    "source_pages": [
+      4
+    ],
+    "panel_ids": [
+      "page_000004_panel_001"
+    ]
+  },
+  {
+    "scene_id": "scene_0008",
+    "event_ids": [
+      "event_0008"
+    ],
+    "source_pages": [
+      4
+    ],
+    "panel_ids": [
+      "page_000004_panel_002"
+    ]
+  },
+  {
+    "scene_id": "scene_0009",
+    "event_ids": [
+      "event_0009"
+    ],
+    "source_pages": [
+      5
+    ],
+    "panel_ids": [
+      "page_000005_panel_001"
+    ]
+  },
+  {
+    "scene_id": "scene_0010",
+    "event_ids": [
+      "event_0010"
+    ],
+    "source_pages": [
+      5
+    ],
+    "panel_ids": [
+      "page_000005_panel_002"
+    ]
+  },
+  {
+    "scene_id": "scene_0011",
+    "event_ids": [
+      "event_0011"
+    ],
+    "source_pages": [
+      6
+    ],
+    "panel_ids": [
+      "page_000006_panel_001"
+    ]
+  },
+  {
+    "scene_id": "scene_0012",
+    "event_ids": [
+      "event_0012"
+    ],
+    "source_pages": [
+      6
+    ],
+    "panel_ids": [
+      "page_000006_panel_002"
+    ]
+  },
+  {
+    "scene_id": "scene_0013",
+    "event_ids": [
+      "event_0013"
+    ],
+    "source_pages": [
+      7
+    ],
+    "panel_ids": [
+      "page_000007_panel_001"
+    ]
+  },
+  {
+    "scene_id": "scene_0014",
+    "event_ids": [
+      "event_0014"
+    ],
+    "source_pages": [
+      7
+    ],
+    "panel_ids": [
+      "page_000007_panel_002"
+    ]
+  },
+  {
+    "scene_id": "scene_0015",
+    "event_ids": [
+      "event_0015"
+    ],
+    "source_pages": [
+      7
+    ],
+    "panel_ids": [
+      "page_000007_panel_002"
+    ]
+  },
+  {
+    "scene_id": "scene_0016",
+    "event_ids": [
+      "event_0016"
+    ],
+    "source_pages": [
+      8
+    ],
+    "panel_ids": [
+      "page_000008_panel_001"
+    ]
+  },
+  {
+    "scene_id": "scene_0017",
+    "event_ids": [
+      "event_0017"
+    ],
+    "source_pages": [
+      8
+    ],
+    "panel_ids": [
+      "page_000008_panel_002"
+    ]
+  }
+]

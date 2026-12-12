@@ -1,0 +1,11 @@
+{
+  "source_events": 17,
+  "segments": 17,
+  "omitted_dialogue": 0,
+  "duplicate_texts": 0,
+  "mode": "source-faithful assembly",
+  "editorial_review_required": true,
+  "limitations": [
+    "Narrative pacing and emotional suitability require audition and review."
+  ]
+}

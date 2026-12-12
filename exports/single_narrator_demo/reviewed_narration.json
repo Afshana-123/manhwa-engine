@@ -1,0 +1,73 @@
+{
+  "event_0002": {
+    "source_text": "The bridge is broken. We must find another way.",
+    "narration": "Mira saw that the bridge was broken. The friends would have to find another way.",
+    "emotion": "serious",
+    "reason": "Editorial third-person adaptation checked against the synthetic source dialogue; no character voice assignment."
+  },
+  "event_0003": {
+    "source_text": "The old ferry is still tied beside the tower.",
+    "narration": "Jon pointed out that the old ferry was still tied beside the tower.",
+    "emotion": "neutral",
+    "reason": "Editorial third-person adaptation checked against the synthetic source dialogue; no character voice assignment."
+  },
+  "event_0004": {
+    "source_text": "Wait. The water is rising around the steps.",
+    "narration": "Eli urged the others to wait as the water rose around the steps.",
+    "emotion": "suspenseful",
+    "reason": "Editorial third-person adaptation checked against the synthetic source dialogue; no character voice assignment."
+  },
+  "event_0006": {
+    "source_text": "Jon, hold this rope while I bring Eli aboard.",
+    "narration": "Mira asked Jon to hold the rope while they brought Eli aboard.",
+    "emotion": "serious",
+    "reason": "Editorial third-person adaptation checked against the synthetic source dialogue; no character voice assignment."
+  },
+  "event_0007": {
+    "source_text": "I have it. Keep your feet away from the edge.",
+    "narration": "Jon confirmed that they had the rope and warned the others to keep their feet away from the edge.",
+    "emotion": "serious",
+    "reason": "Editorial third-person adaptation checked against the synthetic source dialogue; no character voice assignment."
+  },
+  "event_0008": {
+    "source_text": "I am afraid, but I will follow your voice.",
+    "narration": "Eli admitted being afraid, but promised to follow the voice guiding them.",
+    "emotion": "sad",
+    "reason": "Editorial third-person adaptation checked against the synthetic source dialogue; no character voice assignment."
+  },
+  "event_0010": {
+    "source_text": "Stay together. We can pull ourselves across.",
+    "narration": "Mira urged everyone to stay together. They could pull themselves across.",
+    "emotion": "serious",
+    "reason": "Editorial third-person adaptation checked against the synthetic source dialogue; no character voice assignment."
+  },
+  "event_0011": {
+    "source_text": "The rope is caught. I cannot move it.",
+    "narration": "The rope was caught, and Jon could not move it.",
+    "emotion": "suspenseful",
+    "reason": "Editorial third-person adaptation checked against the synthetic source dialogue; no character voice assignment."
+  },
+  "event_0012": {
+    "source_text": "There is a knot beneath your hand. Loosen it.",
+    "narration": "Eli spotted a knot beneath the hand holding the rope and urged that it be loosened.",
+    "emotion": "serious",
+    "reason": "Editorial third-person adaptation checked against the synthetic source dialogue; no character voice assignment."
+  },
+  "event_0015": {
+    "source_text": "You saw it, Eli. You helped us reach the shore.",
+    "narration": "Jon told Eli that they had spotted the problem and helped the friends reach the shore.",
+    "emotion": "excited",
+    "reason": "Editorial third-person adaptation checked against the synthetic source dialogue; no character voice assignment."
+  },
+  "event_0016": {
+    "source_text": "I was still afraid. I just kept looking.",
+    "narration": "Eli admitted that they had still been afraid. They had simply kept looking.",
+    "emotion": "sad",
+    "reason": "Editorial third-person adaptation checked against the synthetic source dialogue; no character voice assignment."
+  },
+  "event_0014": {
+    "source_text": ":Nor",
+    "exclude_label": true,
+    "reason": "Visual review of page7.png confirms this is the OCR-corrupted JON: speaker label, not spoken content. The following event is attributed to Jon in the reviewed narration."
+  }
+}

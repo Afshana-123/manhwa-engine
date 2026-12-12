@@ -25,3 +25,15 @@ llm:
   base_url: http://127.0.0.1:11434
 tts_provider: disabled
 storage_provider: local
+
+source:
+  recursive: true
+  duplicate_policy: reference
+  max_archive_depth: 2
+  max_files: 10000
+  max_file_size_mb: 512
+  max_total_mb: 8192
+  max_pixels: 40000000
+  max_compression_ratio: 1000
+  pdf_dpi: 150
+  min_free_mb: 1024

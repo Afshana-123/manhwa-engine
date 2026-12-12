@@ -2,6 +2,7 @@ from collections.abc import Iterator
 from contextlib import contextmanager
 from dataclasses import dataclass
 from pathlib import Path
+from threading import BoundedSemaphore
 
 from sqlalchemy.engine import Engine
 
@@ -16,6 +17,7 @@ class Runtime:
     settings: Settings
     paths: dict[str, Path]
     engine: Engine
+    import_slots: BoundedSemaphore
 
 
 @contextmanager
@@ -27,7 +29,7 @@ def startup(root: Path = ROOT, project_config: Path | None = None) -> Iterator[R
     try:
         initialize(engine)
         logger.info("Foundation initialized")
-        yield Runtime(settings, paths, engine)
+        yield Runtime(settings, paths, engine, BoundedSemaphore(settings.resources.workers))
     except Exception:
         logger.error("Foundation operation failed")
         raise

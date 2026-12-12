@@ -11,9 +11,11 @@
 
 ## Phase 1 — Source Import and Extraction
 
+Verified complete. See reports/PHASE_1_IMPLEMENTATION_REPORT.md.
+
 - **Objective and responsibilities** — Validate sources and extract ordered, unchanged pages.
 - **Dependencies** — Phase 0.
-- **Inputs** — PDF, ZIP, CBZ, JPG, PNG, WebP or image directory.
+- **Inputs** — PDF, ZIP, CBZ, JPG, JPEG, PNG, WebP, BMP, TIFF, image lists or image directories.
 - **Outputs** — Page manifest and preserved source files.
 - **Acceptance** — Supported inputs import deterministically with safe archive extraction.
 - **Tests** — Mixed formats, corrupt files, traversal and natural sorting.
@@ -45,9 +47,9 @@
 - **Acceptance** — Script fits the runtime budget and traces to the source.
 - **Tests** — Timing, speaker continuity and malformed provider outputs.
 
-## Phase 5 — Multi-Voice TTS
+## Phase 5 — Single-Narrator TTS
 
-- **Objective and responsibilities** — Synthesize consistent voices in chunks.
+- **Objective and responsibilities** — Synthesize one consistent narrator in chunks.
 - **Dependencies** — Phase 4.
 - **Inputs** — Script and voice assignments.
 - **Outputs** — Audio clips with measured timings.
@@ -98,3 +100,8 @@
 - **Outputs** — Benchmarks and release evidence.
 - **Acceptance** — CPU-only benchmark meets agreed budgets and quality gates.
 - **Tests** — Regression, soak and repeatability tests.
+
+## Current execution status
+
+Phases 2–10 have partial implementations. Their acceptance remains open. See
+reports/PHASE_2_TO_10_IMPLEMENTATION_REPORT.md for verified work and remaining tasks.

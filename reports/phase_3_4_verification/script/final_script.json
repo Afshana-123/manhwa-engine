@@ -1,0 +1,429 @@
+{
+  "segments": [
+    {
+      "segment_id": "seg_0001",
+      "scene_id": "scene_0001",
+      "speaker_id": "narrator",
+      "text": "Before sunrise, three friends reached the river.",
+      "kind": "original_narration",
+      "emotion": "neutral",
+      "delivery": "calm",
+      "estimated_duration": 2.8,
+      "source_pages": [
+        1
+      ],
+      "source_text_ids": [
+        "page_000001_text_001",
+        "page_000001_text_002"
+      ],
+      "panel_ids": [
+        "page_000001_panel_001"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "bm_fable"
+    },
+    {
+      "segment_id": "seg_0002",
+      "scene_id": "scene_0002",
+      "speaker_id": "character_mira",
+      "text": "The bridge is broken. We must find another way.",
+      "kind": "original_dialogue",
+      "emotion": "neutral",
+      "delivery": "neutral",
+      "estimated_duration": 3.6,
+      "source_pages": [
+        1
+      ],
+      "source_text_ids": [
+        "page_000001_text_003",
+        "page_000001_text_004"
+      ],
+      "panel_ids": [
+        "page_000001_panel_002"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "am_michael"
+    },
+    {
+      "segment_id": "seg_0003",
+      "scene_id": "scene_0003",
+      "speaker_id": "character_jon",
+      "text": "The old ferry is still tied beside the tower.",
+      "kind": "original_dialogue",
+      "emotion": "neutral",
+      "delivery": "neutral",
+      "estimated_duration": 3.6,
+      "source_pages": [
+        2
+      ],
+      "source_text_ids": [
+        "page_000002_text_001",
+        "page_000002_text_002"
+      ],
+      "panel_ids": [
+        "page_000002_panel_001"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "af_bella"
+    },
+    {
+      "segment_id": "seg_0004",
+      "scene_id": "scene_0004",
+      "speaker_id": "character_eli",
+      "text": "Wait. The water is rising around the steps.",
+      "kind": "original_dialogue",
+      "emotion": "neutral",
+      "delivery": "neutral",
+      "estimated_duration": 3.2,
+      "source_pages": [
+        2
+      ],
+      "source_text_ids": [
+        "page_000002_text_003",
+        "page_000002_text_004"
+      ],
+      "panel_ids": [
+        "page_000002_panel_002"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "am_adam"
+    },
+    {
+      "segment_id": "seg_0005",
+      "scene_id": "scene_0005",
+      "speaker_id": "narrator",
+      "text": "Mira pointed toward the rope beside the ferry.",
+      "kind": "original_narration",
+      "emotion": "neutral",
+      "delivery": "calm",
+      "estimated_duration": 3.2,
+      "source_pages": [
+        3
+      ],
+      "source_text_ids": [
+        "page_000003_text_001",
+        "page_000003_text_002"
+      ],
+      "panel_ids": [
+        "page_000003_panel_001"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "bm_fable"
+    },
+    {
+      "segment_id": "seg_0006",
+      "scene_id": "scene_0006",
+      "speaker_id": "character_mira",
+      "text": "Jon, hold this rope while I bring Eli aboard.",
+      "kind": "original_dialogue",
+      "emotion": "neutral",
+      "delivery": "neutral",
+      "estimated_duration": 3.6,
+      "source_pages": [
+        3
+      ],
+      "source_text_ids": [
+        "page_000003_text_003",
+        "page_000003_text_004"
+      ],
+      "panel_ids": [
+        "page_000003_panel_002"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "am_michael"
+    },
+    {
+      "segment_id": "seg_0007",
+      "scene_id": "scene_0007",
+      "speaker_id": "character_jon",
+      "text": "I have it. Keep your feet away from the edge.",
+      "kind": "original_dialogue",
+      "emotion": "neutral",
+      "delivery": "neutral",
+      "estimated_duration": 4.0,
+      "source_pages": [
+        4
+      ],
+      "source_text_ids": [
+        "page_000004_text_001",
+        "page_000004_text_002"
+      ],
+      "panel_ids": [
+        "page_000004_panel_001"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "af_bella"
+    },
+    {
+      "segment_id": "seg_0008",
+      "scene_id": "scene_0008",
+      "speaker_id": "character_eli",
+      "text": "I am afraid, but I will follow your voice.",
+      "kind": "original_dialogue",
+      "emotion": "neutral",
+      "delivery": "neutral",
+      "estimated_duration": 3.6,
+      "source_pages": [
+        4
+      ],
+      "source_text_ids": [
+        "page_000004_text_003",
+        "page_000004_text_004"
+      ],
+      "panel_ids": [
+        "page_000004_panel_002"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "am_adam"
+    },
+    {
+      "segment_id": "seg_0009",
+      "scene_id": "scene_0009",
+      "speaker_id": "narrator",
+      "text": "The three friends climbed into the wooden boat.",
+      "kind": "original_narration",
+      "emotion": "neutral",
+      "delivery": "calm",
+      "estimated_duration": 3.2,
+      "source_pages": [
+        5
+      ],
+      "source_text_ids": [
+        "page_000005_text_001",
+        "page_000005_text_002"
+      ],
+      "panel_ids": [
+        "page_000005_panel_001"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "bm_fable"
+    },
+    {
+      "segment_id": "seg_0010",
+      "scene_id": "scene_0010",
+      "speaker_id": "character_mira",
+      "text": "Stay together. We can pull ourselves across.",
+      "kind": "original_dialogue",
+      "emotion": "neutral",
+      "delivery": "neutral",
+      "estimated_duration": 2.8,
+      "source_pages": [
+        5
+      ],
+      "source_text_ids": [
+        "page_000005_text_003",
+        "page_000005_text_004"
+      ],
+      "panel_ids": [
+        "page_000005_panel_002"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "am_michael"
+    },
+    {
+      "segment_id": "seg_0011",
+      "scene_id": "scene_0011",
+      "speaker_id": "character_jon",
+      "text": "The rope is caught. I cannot move it.",
+      "kind": "original_dialogue",
+      "emotion": "neutral",
+      "delivery": "neutral",
+      "estimated_duration": 3.2,
+      "source_pages": [
+        6
+      ],
+      "source_text_ids": [
+        "page_000006_text_001",
+        "page_000006_text_002"
+      ],
+      "panel_ids": [
+        "page_000006_panel_001"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "af_bella"
+    },
+    {
+      "segment_id": "seg_0012",
+      "scene_id": "scene_0012",
+      "speaker_id": "character_eli",
+      "text": "There is a knot beneath your hand. Loosen it.",
+      "kind": "original_dialogue",
+      "emotion": "neutral",
+      "delivery": "neutral",
+      "estimated_duration": 3.6,
+      "source_pages": [
+        6
+      ],
+      "source_text_ids": [
+        "page_000006_text_003",
+        "page_000006_text_004"
+      ],
+      "panel_ids": [
+        "page_000006_panel_002"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "am_adam"
+    },
+    {
+      "segment_id": "seg_0013",
+      "scene_id": "scene_0013",
+      "speaker_id": "narrator",
+      "text": "Jon loosened the knot and the ferry moved.",
+      "kind": "original_narration",
+      "emotion": "neutral",
+      "delivery": "calm",
+      "estimated_duration": 3.2,
+      "source_pages": [
+        7
+      ],
+      "source_text_ids": [
+        "page_000007_text_001",
+        "page_000007_text_002"
+      ],
+      "panel_ids": [
+        "page_000007_panel_001"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "bm_fable"
+    },
+    {
+      "segment_id": "seg_0014",
+      "scene_id": "scene_0014",
+      "speaker_id": "narrator",
+      "text": ":Nor",
+      "kind": "unresolved_text",
+      "emotion": "neutral",
+      "delivery": "calm",
+      "estimated_duration": 0.4,
+      "source_pages": [
+        7
+      ],
+      "source_text_ids": [
+        "page_000007_text_003"
+      ],
+      "panel_ids": [
+        "page_000007_panel_002"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "bm_fable"
+    },
+    {
+      "segment_id": "seg_0015",
+      "scene_id": "scene_0015",
+      "speaker_id": "narrator",
+      "text": "You saw it, Eli. You helped us reach the shore.",
+      "kind": "unresolved_text",
+      "emotion": "neutral",
+      "delivery": "calm",
+      "estimated_duration": 4.0,
+      "source_pages": [
+        7
+      ],
+      "source_text_ids": [
+        "page_000007_text_004"
+      ],
+      "panel_ids": [
+        "page_000007_panel_002"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "bm_fable"
+    },
+    {
+      "segment_id": "seg_0016",
+      "scene_id": "scene_0016",
+      "speaker_id": "character_eli",
+      "text": "I was still afraid. I just kept looking.",
+      "kind": "original_dialogue",
+      "emotion": "neutral",
+      "delivery": "neutral",
+      "estimated_duration": 3.2,
+      "source_pages": [
+        8
+      ],
+      "source_text_ids": [
+        "page_000008_text_001",
+        "page_000008_text_002"
+      ],
+      "panel_ids": [
+        "page_000008_panel_001"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "am_adam"
+    },
+    {
+      "segment_id": "seg_0017",
+      "scene_id": "scene_0017",
+      "speaker_id": "narrator",
+      "text": "At sunrise, the friends stepped onto dry land.",
+      "kind": "original_narration",
+      "emotion": "neutral",
+      "delivery": "calm",
+      "estimated_duration": 3.2,
+      "source_pages": [
+        8
+      ],
+      "source_text_ids": [
+        "page_000008_text_003",
+        "page_000008_text_004"
+      ],
+      "panel_ids": [
+        "page_000008_panel_002"
+      ],
+      "voice_provider": "kokoro",
+      "voice_id": "bm_fable"
+    }
+  ],
+  "speakers": {
+    "narrator": {
+      "speaker_id": "narrator",
+      "display_name": "Narrator",
+      "provider": "kokoro",
+      "voice_id": "bm_fable",
+      "language": "en-gb",
+      "speed": 0.95,
+      "delivery": "calm",
+      "pitch": null
+    },
+    "character_mira": {
+      "speaker_id": "character_mira",
+      "display_name": "MIRA",
+      "provider": "kokoro",
+      "voice_id": "am_michael",
+      "language": "en-us",
+      "speed": 1.0,
+      "delivery": "neutral",
+      "pitch": null
+    },
+    "character_jon": {
+      "speaker_id": "character_jon",
+      "display_name": "JON",
+      "provider": "kokoro",
+      "voice_id": "af_bella",
+      "language": "en-us",
+      "speed": 1.0,
+      "delivery": "neutral",
+      "pitch": null
+    },
+    "character_eli": {
+      "speaker_id": "character_eli",
+      "display_name": "ELI",
+      "provider": "kokoro",
+      "voice_id": "am_adam",
+      "language": "en-us",
+      "speed": 1.0,
+      "delivery": "neutral",
+      "pitch": null
+    }
+  },
+  "quality": {
+    "source_events": 17,
+    "segments": 17,
+    "omitted_dialogue": 0,
+    "duplicate_texts": 0,
+    "mode": "source-faithful assembly",
+    "editorial_review_required": true,
+    "limitations": [
+      "Narrative pacing and emotional suitability require audition and review."
+    ]
+  }
+}

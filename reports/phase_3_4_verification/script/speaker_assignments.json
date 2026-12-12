@@ -1,0 +1,42 @@
+{
+  "narrator": {
+    "speaker_id": "narrator",
+    "display_name": "Narrator",
+    "provider": "kokoro",
+    "voice_id": "bm_fable",
+    "language": "en-gb",
+    "speed": 0.95,
+    "delivery": "calm",
+    "pitch": null
+  },
+  "character_mira": {
+    "speaker_id": "character_mira",
+    "display_name": "MIRA",
+    "provider": "kokoro",
+    "voice_id": "am_michael",
+    "language": "en-us",
+    "speed": 1.0,
+    "delivery": "neutral",
+    "pitch": null
+  },
+  "character_jon": {
+    "speaker_id": "character_jon",
+    "display_name": "JON",
+    "provider": "kokoro",
+    "voice_id": "af_bella",
+    "language": "en-us",
+    "speed": 1.0,
+    "delivery": "neutral",
+    "pitch": null
+  },
+  "character_eli": {
+    "speaker_id": "character_eli",
+    "display_name": "ELI",
+    "provider": "kokoro",
+    "voice_id": "am_adam",
+    "language": "en-us",
+    "speed": 1.0,
+    "delivery": "neutral",
+    "pitch": null
+  }
+}

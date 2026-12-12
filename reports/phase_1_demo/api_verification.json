@@ -1,0 +1,8 @@
+{
+  "import_http_status": 202,
+  "acceptance_seconds": 0.0444677000050433,
+  "health_checks_during_polling": 59,
+  "observed_running": true,
+  "final_status": "completed_with_warnings",
+  "valid_pages": 101
+}

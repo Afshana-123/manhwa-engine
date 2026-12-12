@@ -5,6 +5,8 @@ import yaml
 from pydantic import AnyHttpUrl, BaseModel, ConfigDict, PositiveInt, SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from app.engines.source.options import ImportOptions
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -56,6 +58,7 @@ class Settings(BaseSettings):
         env_prefix="MANHWA_", env_nested_delimiter="__", extra="forbid", hide_input_in_errors=True
     )
 
+    source: ImportOptions = ImportOptions()
     paths: Paths
     render: Render
     audio: Audio

@@ -1,0 +1,14 @@
+{
+  "duration_seconds_including_cli_startup": 8.93006039998727,
+  "extraction_seconds": 3.4412765000015497,
+  "peak_process_working_set_bytes": 118243328,
+  "workspace_bytes": 2033146,
+  "extracted_files": 100,
+  "valid_pages": 101,
+  "duplicates": 1,
+  "invalid_files": 1,
+  "source_sha256_unchanged": "6d29465de07cbd021a49edb59a154177a07d67bc8a6bdb0fc04b93f04d35bac0",
+  "episode_id": 2,
+  "project_id": 2,
+  "workspace": "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_b24f8dbe0c5e4846af851f621d10ff1d"
+}

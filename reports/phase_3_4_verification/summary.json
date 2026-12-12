@@ -1,0 +1,14 @@
+{
+  "pages": 8,
+  "panels": 16,
+  "ocr_regions": 32,
+  "characters": 3,
+  "script_segments": 17,
+  "speaker_ids": [
+    "narrator",
+    "character_mira",
+    "character_jon",
+    "character_eli"
+  ],
+  "status": "source_faithful_assembly_requires_editorial_review"
+}

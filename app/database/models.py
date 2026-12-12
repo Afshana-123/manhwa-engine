@@ -17,6 +17,7 @@ class Episode(Base):
     id: Mapped[int] = mapped_column(primary_key=True)
     project_id: Mapped[int] = mapped_column(ForeignKey("projects.id"), index=True)
     source: Mapped[str]
+    import_data: Mapped[dict | None] = mapped_column(JSON, nullable=True)
 
 
 class Job(Base):

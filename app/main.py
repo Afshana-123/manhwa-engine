@@ -9,6 +9,7 @@ from app.core.config import ROOT
 from app.core.diagnostics import diagnostics, system_info
 from app.core.runtime import startup
 from app.database.models import Project
+from app.engines.source.api import router
 
 
 def create_app(root: Path = ROOT, project_config: Path | None = None) -> FastAPI:
@@ -39,6 +40,14 @@ def create_app(root: Path = ROOT, project_config: Path | None = None) -> FastAPI
             rows = session.scalars(select(Project).order_by(Project.id))
             return [{"id": row.id, "name": row.name} for row in rows]
 
+    app.include_router(router)
+    try:
+        from app.orchestrator.api import router as production_router
+    except ModuleNotFoundError as error:
+        if error.name not in {"filelock", "soundfile", "numpy", "cv2"}:
+            raise
+    else:
+        app.include_router(production_router)
     return app
 
 

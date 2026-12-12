@@ -22,3 +22,9 @@ Read this file and IMPLEMENTATION_STATUS.md before any modification.
 18. Never overwrite existing user files without authorization.
 19. Never expose credentials.
 20. Do not implement future phases prematurely.
+
+21. Preserve source evidence and mark unresolved speaker identities explicitly.
+22. Never substitute test signals for production speech or claim voice quality without auditions.
+23. Keep production acceptance open until real audio, video and recovery checks pass.
+
+24. Active production uses one configurable narrator. Adapt character conversations into source-grounded third-person narration and preserve historical voice assets.

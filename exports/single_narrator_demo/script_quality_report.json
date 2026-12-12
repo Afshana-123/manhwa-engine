@@ -1,0 +1,32 @@
+{
+  "source_events": 17,
+  "segments": 16,
+  "omitted_dialogue": 0,
+  "mode": "single_narrator",
+  "editorial_review_required": true,
+  "excluded_labels": [
+    {
+      "event_id": "event_0014",
+      "source_text": ":Nor",
+      "exclude_label": true,
+      "reason": "Visual review of page7.png confirms this is the OCR-corrupted JON: speaker label, not spoken content. The following event is attributed to Jon in the reviewed narration."
+    }
+  ],
+  "reviewed_event_ids": [
+    "event_0002",
+    "event_0003",
+    "event_0004",
+    "event_0006",
+    "event_0007",
+    "event_0008",
+    "event_0010",
+    "event_0011",
+    "event_0012",
+    "event_0015",
+    "event_0016",
+    "event_0014"
+  ],
+  "limitations": [
+    "Meaning and delivery require source comparison and listening."
+  ]
+}

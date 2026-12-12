@@ -1,0 +1,13 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch_version": "2.15.0+cpu",
+  "torch_cuda_available": false,
+  "onnx_available_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "tts": "Windows System.Speech CPU",
+  "renderer": "FFmpeg libx264 software encoder",
+  "narration": "Source-reviewed editorial narration; automatic local model adaptation failed validation",
+  "ollama_config_num_gpu": 0
+}

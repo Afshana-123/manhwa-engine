@@ -1,0 +1,3115 @@
+{
+  "job_id": 1,
+  "project_id": 3,
+  "status": "FAILED",
+  "stages": {
+    "configuration": {
+      "options": {
+        "command": "produce",
+        "project_name": "Production integration verification",
+        "episode_name": "Episode",
+        "duration": "2m",
+        "narrator_voice": "bm_fable",
+        "llm_provider": "extractive",
+        "llm_model": null,
+        "tts_provider": "kokoro",
+        "model_directory": "models/kokoro",
+        "music": null
+      },
+      "workspace": "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af",
+      "project_id": 3
+    },
+    "PROCESSING": {
+      "key": "de34d8694907e52e98517af6085443127592df7ecdbc9d0a5ebb4e64b42a34ae",
+      "result": {
+        "panels": [
+          {
+            "panel_id": "page_000001_panel_001",
+            "source_page": 1,
+            "source_path": "extracted/pages/page_000001.png",
+            "bounds": [
+              20,
+              20,
+              1181,
+              791
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000001_panel_001.png"
+          },
+          {
+            "panel_id": "page_000001_panel_002",
+            "source_page": 1,
+            "source_path": "extracted/pages/page_000001.png",
+            "bounds": [
+              20,
+              820,
+              1181,
+              1591
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000001_panel_002.png"
+          },
+          {
+            "panel_id": "page_000002_panel_001",
+            "source_page": 2,
+            "source_path": "extracted/pages/page_000002.png",
+            "bounds": [
+              20,
+              20,
+              1381,
+              491
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000002_panel_001.png"
+          },
+          {
+            "panel_id": "page_000002_panel_002",
+            "source_page": 2,
+            "source_path": "extracted/pages/page_000002.png",
+            "bounds": [
+              20,
+              520,
+              1381,
+              991
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000002_panel_002.png"
+          },
+          {
+            "panel_id": "page_000003_panel_001",
+            "source_page": 3,
+            "source_path": "extracted/pages/page_000003.png",
+            "bounds": [
+              20,
+              20,
+              1181,
+              791
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000003_panel_001.png"
+          },
+          {
+            "panel_id": "page_000003_panel_002",
+            "source_page": 3,
+            "source_path": "extracted/pages/page_000003.png",
+            "bounds": [
+              20,
+              820,
+              1181,
+              1591
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000003_panel_002.png"
+          },
+          {
+            "panel_id": "page_000004_panel_001",
+            "source_page": 4,
+            "source_path": "extracted/pages/page_000004.png",
+            "bounds": [
+              20,
+              20,
+              1381,
+              491
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000004_panel_001.png"
+          },
+          {
+            "panel_id": "page_000004_panel_002",
+            "source_page": 4,
+            "source_path": "extracted/pages/page_000004.png",
+            "bounds": [
+              20,
+              520,
+              1381,
+              991
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000004_panel_002.png"
+          },
+          {
+            "panel_id": "page_000005_panel_001",
+            "source_page": 5,
+            "source_path": "extracted/pages/page_000005.png",
+            "bounds": [
+              20,
+              20,
+              1181,
+              791
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000005_panel_001.png"
+          },
+          {
+            "panel_id": "page_000005_panel_002",
+            "source_page": 5,
+            "source_path": "extracted/pages/page_000005.png",
+            "bounds": [
+              20,
+              820,
+              1181,
+              1591
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000005_panel_002.png"
+          },
+          {
+            "panel_id": "page_000006_panel_001",
+            "source_page": 6,
+            "source_path": "extracted/pages/page_000006.png",
+            "bounds": [
+              20,
+              20,
+              1381,
+              491
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000006_panel_001.png"
+          },
+          {
+            "panel_id": "page_000006_panel_002",
+            "source_page": 6,
+            "source_path": "extracted/pages/page_000006.png",
+            "bounds": [
+              20,
+              520,
+              1381,
+              991
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000006_panel_002.png"
+          },
+          {
+            "panel_id": "page_000007_panel_001",
+            "source_page": 7,
+            "source_path": "extracted/pages/page_000007.png",
+            "bounds": [
+              20,
+              20,
+              1181,
+              791
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000007_panel_001.png"
+          },
+          {
+            "panel_id": "page_000007_panel_002",
+            "source_page": 7,
+            "source_path": "extracted/pages/page_000007.png",
+            "bounds": [
+              20,
+              820,
+              1181,
+              1591
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000007_panel_002.png"
+          },
+          {
+            "panel_id": "page_000008_panel_001",
+            "source_page": 8,
+            "source_path": "extracted/pages/page_000008.png",
+            "bounds": [
+              20,
+              20,
+              1381,
+              491
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000008_panel_001.png"
+          },
+          {
+            "panel_id": "page_000008_panel_002",
+            "source_page": 8,
+            "source_path": "extracted/pages/page_000008.png",
+            "bounds": [
+              20,
+              520,
+              1381,
+              991
+            ],
+            "coordinate_space": "exif_normalized_page",
+            "review_required": false,
+            "confidence": 0.8,
+            "image": "production/1/processing_de34d8694907/panels/page_000008_panel_002.png"
+          }
+        ],
+        "text": [
+          {
+            "polygon": [
+              [
+                44.0,
+                54.0
+              ],
+              [
+                210.0,
+                54.0
+              ],
+              [
+                210.0,
+                81.0
+              ],
+              [
+                44.0,
+                81.0
+              ]
+            ],
+            "text": "NARRATOR:",
+            "confidence": 0.9893539680374993,
+            "text_id": "page_000001_text_001",
+            "source_page": 1,
+            "panel_ids": [
+              "page_000001_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                43.0,
+                101.0
+              ],
+              [
+                634.0,
+                103.0
+              ],
+              [
+                633.0,
+                133.0
+              ],
+              [
+                42.0,
+                131.0
+              ]
+            ],
+            "text": "Before sunrise, three friends reached the river.",
+            "confidence": 0.9971489819387594,
+            "text_id": "page_000001_text_002",
+            "source_page": 1,
+            "panel_ids": [
+              "page_000001_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                41.0,
+                852.0
+              ],
+              [
+                126.0,
+                852.0
+              ],
+              [
+                126.0,
+                883.0
+              ],
+              [
+                41.0,
+                883.0
+              ]
+            ],
+            "text": "MIRA:",
+            "confidence": 0.9804128766059875,
+            "text_id": "page_000001_text_003",
+            "source_page": 1,
+            "panel_ids": [
+              "page_000001_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                44.0,
+                900.0
+              ],
+              [
+                657.0,
+                903.0
+              ],
+              [
+                657.0,
+                936.0
+              ],
+              [
+                43.0,
+                933.0
+              ]
+            ],
+            "text": "The bridge is broken. We must find another way.",
+            "confidence": 0.9984934647032555,
+            "text_id": "page_000001_text_004",
+            "source_page": 1,
+            "panel_ids": [
+              "page_000001_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                43.0,
+                51.0
+              ],
+              [
+                112.0,
+                51.0
+              ],
+              [
+                112.0,
+                84.0
+              ],
+              [
+                43.0,
+                84.0
+              ]
+            ],
+            "text": "JON:",
+            "confidence": 0.9927442371845245,
+            "text_id": "page_000002_text_001",
+            "source_page": 2,
+            "panel_ids": [
+              "page_000002_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                43.0,
+                100.0
+              ],
+              [
+                561.0,
+                102.0
+              ],
+              [
+                561.0,
+                135.0
+              ],
+              [
+                43.0,
+                133.0
+              ]
+            ],
+            "text": "The old ferry is still tied beside the tower.",
+            "confidence": 0.9649628930621676,
+            "text_id": "page_000002_text_002",
+            "source_page": 2,
+            "panel_ids": [
+              "page_000002_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                42.0,
+                550.0
+              ],
+              [
+                100.0,
+                550.0
+              ],
+              [
+                100.0,
+                584.0
+              ],
+              [
+                42.0,
+                584.0
+              ]
+            ],
+            "text": "ELI:",
+            "confidence": 0.9396865963935852,
+            "text_id": "page_000002_text_003",
+            "source_page": 2,
+            "panel_ids": [
+              "page_000002_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                42.0,
+                601.0
+              ],
+              [
+                572.0,
+                605.0
+              ],
+              [
+                572.0,
+                635.0
+              ],
+              [
+                42.0,
+                631.0
+              ]
+            ],
+            "text": "Wait. The water is rising around the steps.",
+            "confidence": 0.9812054121217062,
+            "text_id": "page_000002_text_004",
+            "source_page": 2,
+            "panel_ids": [
+              "page_000002_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                44.0,
+                54.0
+              ],
+              [
+                209.0,
+                54.0
+              ],
+              [
+                209.0,
+                81.0
+              ],
+              [
+                44.0,
+                81.0
+              ]
+            ],
+            "text": "NARRATOR:",
+            "confidence": 0.9870111346244812,
+            "text_id": "page_000003_text_001",
+            "source_page": 3,
+            "panel_ids": [
+              "page_000003_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                42.0,
+                101.0
+              ],
+              [
+                620.0,
+                103.0
+              ],
+              [
+                620.0,
+                136.0
+              ],
+              [
+                41.0,
+                134.0
+              ]
+            ],
+            "text": "Mira pointed toward the rope beside the ferry.",
+            "confidence": 0.9889431751292684,
+            "text_id": "page_000003_text_002",
+            "source_page": 3,
+            "panel_ids": [
+              "page_000003_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                41.0,
+                852.0
+              ],
+              [
+                126.0,
+                852.0
+              ],
+              [
+                126.0,
+                883.0
+              ],
+              [
+                41.0,
+                883.0
+              ]
+            ],
+            "text": "MIRA:",
+            "confidence": 0.9815110087394714,
+            "text_id": "page_000003_text_003",
+            "source_page": 3,
+            "panel_ids": [
+              "page_000003_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                43.0,
+                903.0
+              ],
+              [
+                579.0,
+                903.0
+              ],
+              [
+                579.0,
+                933.0
+              ],
+              [
+                43.0,
+                933.0
+              ]
+            ],
+            "text": "Jon, hold this rope while I bring Eli aboard.",
+            "confidence": 0.9947284976641337,
+            "text_id": "page_000003_text_004",
+            "source_page": 3,
+            "panel_ids": [
+              "page_000003_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                43.0,
+                51.0
+              ],
+              [
+                112.0,
+                51.0
+              ],
+              [
+                112.0,
+                84.0
+              ],
+              [
+                43.0,
+                84.0
+              ]
+            ],
+            "text": "JON:",
+            "confidence": 0.9928345233201981,
+            "text_id": "page_000004_text_001",
+            "source_page": 4,
+            "panel_ids": [
+              "page_000004_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                42.0,
+                100.0
+              ],
+              [
+                612.0,
+                104.0
+              ],
+              [
+                611.0,
+                137.0
+              ],
+              [
+                42.0,
+                133.0
+              ]
+            ],
+            "text": "I have it. Keep your feet away from the edge.",
+            "confidence": 0.9849155227343241,
+            "text_id": "page_000004_text_002",
+            "source_page": 4,
+            "panel_ids": [
+              "page_000004_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                43.0,
+                552.0
+              ],
+              [
+                99.0,
+                552.0
+              ],
+              [
+                99.0,
+                583.0
+              ],
+              [
+                43.0,
+                583.0
+              ]
+            ],
+            "text": "ELI:",
+            "confidence": 0.9564984291791916,
+            "text_id": "page_000004_text_003",
+            "source_page": 4,
+            "panel_ids": [
+              "page_000004_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                43.0,
+                602.0
+              ],
+              [
+                520.0,
+                603.0
+              ],
+              [
+                520.0,
+                633.0
+              ],
+              [
+                43.0,
+                632.0
+              ]
+            ],
+            "text": "I am afraid, but I will follow your voice.",
+            "confidence": 0.992556760708491,
+            "text_id": "page_000004_text_004",
+            "source_page": 4,
+            "panel_ids": [
+              "page_000004_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                44.0,
+                54.0
+              ],
+              [
+                210.0,
+                54.0
+              ],
+              [
+                210.0,
+                81.0
+              ],
+              [
+                44.0,
+                81.0
+              ]
+            ],
+            "text": "NARRATOR:",
+            "confidence": 0.9886045588387383,
+            "text_id": "page_000005_text_001",
+            "source_page": 5,
+            "panel_ids": [
+              "page_000005_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                43.0,
+                102.0
+              ],
+              [
+                647.0,
+                102.0
+              ],
+              [
+                647.0,
+                131.0
+              ],
+              [
+                43.0,
+                131.0
+              ]
+            ],
+            "text": "The three friends climbed into the wooden boat.",
+            "confidence": 0.9788919382906974,
+            "text_id": "page_000005_text_002",
+            "source_page": 5,
+            "panel_ids": [
+              "page_000005_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                42.0,
+                852.0
+              ],
+              [
+                126.0,
+                852.0
+              ],
+              [
+                126.0,
+                883.0
+              ],
+              [
+                42.0,
+                883.0
+              ]
+            ],
+            "text": "MIRA:",
+            "confidence": 0.9669756770133973,
+            "text_id": "page_000005_text_003",
+            "source_page": 5,
+            "panel_ids": [
+              "page_000005_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                44.0,
+                901.0
+              ],
+              [
+                608.0,
+                903.0
+              ],
+              [
+                608.0,
+                936.0
+              ],
+              [
+                43.0,
+                934.0
+              ]
+            ],
+            "text": "Stay together. We can pull ourselves across.",
+            "confidence": 0.9898821968923915,
+            "text_id": "page_000005_text_004",
+            "source_page": 5,
+            "panel_ids": [
+              "page_000005_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                43.0,
+                51.0
+              ],
+              [
+                112.0,
+                51.0
+              ],
+              [
+                112.0,
+                84.0
+              ],
+              [
+                43.0,
+                84.0
+              ]
+            ],
+            "text": "JON:",
+            "confidence": 0.9922201186418533,
+            "text_id": "page_000006_text_001",
+            "source_page": 6,
+            "panel_ids": [
+              "page_000006_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                45.0,
+                103.0
+              ],
+              [
+                506.0,
+                103.0
+              ],
+              [
+                506.0,
+                133.0
+              ],
+              [
+                45.0,
+                133.0
+              ]
+            ],
+            "text": "The rope is caught. I cannot move it.",
+            "confidence": 0.9924651174931913,
+            "text_id": "page_000006_text_002",
+            "source_page": 6,
+            "panel_ids": [
+              "page_000006_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                42.0,
+                550.0
+              ],
+              [
+                100.0,
+                550.0
+              ],
+              [
+                100.0,
+                584.0
+              ],
+              [
+                42.0,
+                584.0
+              ]
+            ],
+            "text": "ELI:",
+            "confidence": 0.9337758719921112,
+            "text_id": "page_000006_text_003",
+            "source_page": 6,
+            "panel_ids": [
+              "page_000006_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                44.0,
+                601.0
+              ],
+              [
+                619.0,
+                603.0
+              ],
+              [
+                618.0,
+                633.0
+              ],
+              [
+                44.0,
+                631.0
+              ]
+            ],
+            "text": "There is a knot beneath your hand. Loosen it.",
+            "confidence": 0.9928527315457661,
+            "text_id": "page_000006_text_004",
+            "source_page": 6,
+            "panel_ids": [
+              "page_000006_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                44.0,
+                54.0
+              ],
+              [
+                210.0,
+                54.0
+              ],
+              [
+                210.0,
+                81.0
+              ],
+              [
+                44.0,
+                81.0
+              ]
+            ],
+            "text": "NARRATOR:",
+            "confidence": 0.9888243145412869,
+            "text_id": "page_000007_text_001",
+            "source_page": 7,
+            "panel_ids": [
+              "page_000007_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                41.0,
+                100.0
+              ],
+              [
+                596.0,
+                101.0
+              ],
+              [
+                596.0,
+                134.0
+              ],
+              [
+                40.0,
+                133.0
+              ]
+            ],
+            "text": "Jon loosened the knot and the ferry moved.",
+            "confidence": 0.9913798925422487,
+            "text_id": "page_000007_text_002",
+            "source_page": 7,
+            "panel_ids": [
+              "page_000007_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                43.0,
+                851.0
+              ],
+              [
+                112.0,
+                851.0
+              ],
+              [
+                112.0,
+                883.0
+              ],
+              [
+                43.0,
+                883.0
+              ]
+            ],
+            "text": ":Nor",
+            "confidence": 0.8368387222290039,
+            "text_id": "page_000007_text_003",
+            "source_page": 7,
+            "panel_ids": [
+              "page_000007_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                41.0,
+                902.0
+              ],
+              [
+                636.0,
+                903.0
+              ],
+              [
+                635.0,
+                932.0
+              ],
+              [
+                41.0,
+                931.0
+              ]
+            ],
+            "text": "You saw it, Eli. You helped us reach the shore.",
+            "confidence": 0.9777669475433675,
+            "text_id": "page_000007_text_004",
+            "source_page": 7,
+            "panel_ids": [
+              "page_000007_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                42.0,
+                50.0
+              ],
+              [
+                100.0,
+                50.0
+              ],
+              [
+                100.0,
+                84.0
+              ],
+              [
+                42.0,
+                84.0
+              ]
+            ],
+            "text": "ELI:",
+            "confidence": 0.9368295669555664,
+            "text_id": "page_000008_text_001",
+            "source_page": 8,
+            "panel_ids": [
+              "page_000008_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                41.0,
+                98.0
+              ],
+              [
+                481.0,
+                104.0
+              ],
+              [
+                481.0,
+                137.0
+              ],
+              [
+                41.0,
+                131.0
+              ]
+            ],
+            "text": "I was still afraid. I just kept looking.",
+            "confidence": 0.9956450492143631,
+            "text_id": "page_000008_text_002",
+            "source_page": 8,
+            "panel_ids": [
+              "page_000008_panel_001"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                44.0,
+                551.0
+              ],
+              [
+                212.0,
+                551.0
+              ],
+              [
+                212.0,
+                582.0
+              ],
+              [
+                44.0,
+                582.0
+              ]
+            ],
+            "text": "NARRATOR:",
+            "confidence": 0.9894924230045743,
+            "text_id": "page_000008_text_003",
+            "source_page": 8,
+            "panel_ids": [
+              "page_000008_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          },
+          {
+            "polygon": [
+              [
+                44.0,
+                602.0
+              ],
+              [
+                610.0,
+                602.0
+              ],
+              [
+                610.0,
+                632.0
+              ],
+              [
+                44.0,
+                632.0
+              ]
+            ],
+            "text": "At sunrise, the friends stepped onto dry land.",
+            "confidence": 0.9895114807978921,
+            "text_id": "page_000008_text_004",
+            "source_page": 8,
+            "panel_ids": [
+              "page_000008_panel_002"
+            ],
+            "kind": "unresolved",
+            "review_required": false
+          }
+        ],
+        "order": [
+          {
+            "source_page": 1,
+            "panels": [
+              "page_000001_panel_001",
+              "page_000001_panel_002"
+            ],
+            "review_required": false,
+            "direction": "ltr"
+          },
+          {
+            "source_page": 2,
+            "panels": [
+              "page_000002_panel_001",
+              "page_000002_panel_002"
+            ],
+            "review_required": false,
+            "direction": "ltr"
+          },
+          {
+            "source_page": 3,
+            "panels": [
+              "page_000003_panel_001",
+              "page_000003_panel_002"
+            ],
+            "review_required": false,
+            "direction": "ltr"
+          },
+          {
+            "source_page": 4,
+            "panels": [
+              "page_000004_panel_001",
+              "page_000004_panel_002"
+            ],
+            "review_required": false,
+            "direction": "ltr"
+          },
+          {
+            "source_page": 5,
+            "panels": [
+              "page_000005_panel_001",
+              "page_000005_panel_002"
+            ],
+            "review_required": false,
+            "direction": "ltr"
+          },
+          {
+            "source_page": 6,
+            "panels": [
+              "page_000006_panel_001",
+              "page_000006_panel_002"
+            ],
+            "review_required": false,
+            "direction": "ltr"
+          },
+          {
+            "source_page": 7,
+            "panels": [
+              "page_000007_panel_001",
+              "page_000007_panel_002"
+            ],
+            "review_required": false,
+            "direction": "ltr"
+          },
+          {
+            "source_page": 8,
+            "panels": [
+              "page_000008_panel_001",
+              "page_000008_panel_002"
+            ],
+            "review_required": false,
+            "direction": "ltr"
+          }
+        ],
+        "report": {
+          "pages": 8,
+          "panels": 16,
+          "text_regions": 32,
+          "review_pages": 0,
+          "duration_seconds": 51.63219679996837
+        }
+      },
+      "artifacts": {
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\metadata\\ocr_results.json": "3dff69e4a5229603b69d3286a3e31f469ff10d669cf9e26c244509fdfceb984a",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\metadata\\panel_manifest.json": "307eb21c82bb6871ee6f7e0e4e416fc69ef3ac0ac956da9f369a6f4bb77ab170",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\metadata\\processing_report.json": "15c67962dbc92f21ced93abbf32b07b1bdca838e5707d0c31bb3e45336a20a04",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\metadata\\reading_order.json": "0eefda74e78e8390fd984a6ece2ebc75cbf93d252d35ed4d9e81b1a8974daad7",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\ocr\\3effc5fdbd2eab13533d24378bd01a33faa4a001fd3d10fc69deb0f6871230ab_rapidocr_v1.json": "5471a1fe5b7a9ccd061d64ef1217df5ef6fda1c670abb7c4c46387146c2dad29",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\ocr\\3fe368ba8dee77b0499314a40133d4079a81f70406fd93694d81797e367d4309_rapidocr_v1.json": "8c75aa34a01bf208a2a7f1d615ffb5fb48eb19d55162cd92fd3d4e1b46889618",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\ocr\\9147427ed90d9ea5eaa95e45a104440ae7b030a63fb9b0d3ff23e9a3742a6285_rapidocr_v1.json": "e3c3c31f190617c0c5c12ccd9a9ef3df261cefd9b3cfbb5158b63e6867631507",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\ocr\\9fd086a447525548248750eb4915107a029e2d67cde764b7d321cf951bbdabdf_rapidocr_v1.json": "23b3f998aa14e385581ada532cce4f2509de017e4d256cde73e844f224908215",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\ocr\\bf2d750f4122bbe97406243020fb0888e009b2d8b3ee7621b27f7c75787f13cb_rapidocr_v1.json": "92bec638b9dd8d04af50a0ec6c3605ee1f8db9943179af88c9b676a8904f9d40",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\ocr\\c5757237af0cf02db4d9e1d2ce98009db1974a76a6c59907b6f7981a691d2a9e_rapidocr_v1.json": "a144bd8b92e813217b52b07c4e279c78dc7804c1770220d06e47d65326dc4ad8",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\ocr\\e07c2f53c46bea0acaa5f426c0c77e9a034ab6ef7956190ff29c5f0532f1244a_rapidocr_v1.json": "768a02544807f083532151d2d27acb164b35c45e5c6db8ad19dd822508cacdce",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\ocr\\e9ac1203591188ad57ac8cc6a3ae26396687b4d23c731680130ad714d197628f_rapidocr_v1.json": "54234fe2cbbaac60f769238983817c58890ad938be9dbef5ce195a1dbc9c939b",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\pages\\page_000001.png": "3fe368ba8dee77b0499314a40133d4079a81f70406fd93694d81797e367d4309",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\pages\\page_000002.png": "c5757237af0cf02db4d9e1d2ce98009db1974a76a6c59907b6f7981a691d2a9e",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\pages\\page_000003.png": "e07c2f53c46bea0acaa5f426c0c77e9a034ab6ef7956190ff29c5f0532f1244a",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\pages\\page_000004.png": "9147427ed90d9ea5eaa95e45a104440ae7b030a63fb9b0d3ff23e9a3742a6285",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\pages\\page_000005.png": "9fd086a447525548248750eb4915107a029e2d67cde764b7d321cf951bbdabdf",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\pages\\page_000006.png": "e9ac1203591188ad57ac8cc6a3ae26396687b4d23c731680130ad714d197628f",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\pages\\page_000007.png": "3effc5fdbd2eab13533d24378bd01a33faa4a001fd3d10fc69deb0f6871230ab",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\pages\\page_000008.png": "bf2d750f4122bbe97406243020fb0888e009b2d8b3ee7621b27f7c75787f13cb",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000001_panel_001.png": "4b0291ebac8afc3cdd865520c9b2f4e483cb92e0e0c6d99e1c7fa07d589bb48a",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000001_panel_002.png": "45c3c7130e3ad6defa7d09f0cdcc2ef50b14e80eb6f6b811df6f1c9c92c41df9",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000002_panel_001.png": "224a9709bfa3e195d50e1f79dd069f3241649e9786c4a88a943b67cbbb2eb4f3",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000002_panel_002.png": "f175d21a042c73586d071372d56dfbe2aced24c0b17223bf1b489fc2ca8ce04d",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000003_panel_001.png": "076efd164d7bf3715c3c83c42ee27ed8fae63dae4d3a6d16c17e1f603192c96e",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000003_panel_002.png": "5806f25866e37366d50c9bbc59aa23505c3d87e26cea3f0ff98a8baf805e5e2d",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000004_panel_001.png": "38de601f00d5a42d5e3c78ce0a1a7e3a931dc869ff2083ba7fa41efa711b554c",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000004_panel_002.png": "2db33a5c099556b4a3d25915dad6686d3b22f661423bbdd08681937dc2791503",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000005_panel_001.png": "064bcd97dc1c6a3483d677ac53d0acd9642363dec880f3939817feffb067c46b",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000005_panel_002.png": "57033d57c58e2a7838f3e6e0e6aa858d4c7219a5ec4399338d462331f3e453f9",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000006_panel_001.png": "bb95e4dcbd01154fb073162ec9e883eef62d30d668db8175076e29ae7b6c9852",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000006_panel_002.png": "74852518f3b70b49cdf5841b3bc862d5f36df45d3565622bb18475954089e4cc",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000007_panel_001.png": "d53e5b3f44924dfc669318b23784a17bc69f4e1c4930922a47c58b408ecc6b6c",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000007_panel_002.png": "7f9b4b8f3cd4d0d4c8a17b958ace677dfcf9c7c3aa9efb9e183ec0ea5075a03e",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000008_panel_001.png": "d1f98109e9419f3067f58840d17fadef5f68d8dc749bbe431f79cc7cac738c46",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\processing_de34d8694907\\panels\\page_000008_panel_002.png": "05788052457b57e6037f0335b35b00e5f313389c373ca0c047066cbc82d99ed5"
+      },
+      "seconds": 54.52318090002518,
+      "status": "COMPLETED"
+    },
+    "ANALYZING": {
+      "key": "def390a587f26359f13e5873ce4bc22f651b4a7084476663c09aded3253c0574",
+      "result": {
+        "events": [
+          {
+            "event_id": "event_0001",
+            "text": "NARRATOR:",
+            "original_text": "NARRATOR:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              1
+            ],
+            "source_text_ids": [
+              "page_000001_text_001"
+            ],
+            "panel_ids": [
+              "page_000001_panel_001"
+            ],
+            "confidence": 0.9893539680374993
+          },
+          {
+            "event_id": "event_0002",
+            "text": "Before sunrise, three friends reached the river.",
+            "original_text": "Before sunrise, three friends reached the river.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              1
+            ],
+            "source_text_ids": [
+              "page_000001_text_002"
+            ],
+            "panel_ids": [
+              "page_000001_panel_001"
+            ],
+            "confidence": 0.9971489819387594
+          },
+          {
+            "event_id": "event_0003",
+            "text": "MIRA:",
+            "original_text": "MIRA:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              1
+            ],
+            "source_text_ids": [
+              "page_000001_text_003"
+            ],
+            "panel_ids": [
+              "page_000001_panel_002"
+            ],
+            "confidence": 0.9804128766059875
+          },
+          {
+            "event_id": "event_0004",
+            "text": "The bridge is broken. We must find another way.",
+            "original_text": "The bridge is broken. We must find another way.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              1
+            ],
+            "source_text_ids": [
+              "page_000001_text_004"
+            ],
+            "panel_ids": [
+              "page_000001_panel_002"
+            ],
+            "confidence": 0.9984934647032555
+          },
+          {
+            "event_id": "event_0005",
+            "text": "JON:",
+            "original_text": "JON:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              2
+            ],
+            "source_text_ids": [
+              "page_000002_text_001"
+            ],
+            "panel_ids": [
+              "page_000002_panel_001"
+            ],
+            "confidence": 0.9927442371845245
+          },
+          {
+            "event_id": "event_0006",
+            "text": "The old ferry is still tied beside the tower.",
+            "original_text": "The old ferry is still tied beside the tower.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              2
+            ],
+            "source_text_ids": [
+              "page_000002_text_002"
+            ],
+            "panel_ids": [
+              "page_000002_panel_001"
+            ],
+            "confidence": 0.9649628930621676
+          },
+          {
+            "event_id": "event_0007",
+            "text": "ELI:",
+            "original_text": "ELI:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              2
+            ],
+            "source_text_ids": [
+              "page_000002_text_003"
+            ],
+            "panel_ids": [
+              "page_000002_panel_002"
+            ],
+            "confidence": 0.9396865963935852
+          },
+          {
+            "event_id": "event_0008",
+            "text": "Wait. The water is rising around the steps.",
+            "original_text": "Wait. The water is rising around the steps.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              2
+            ],
+            "source_text_ids": [
+              "page_000002_text_004"
+            ],
+            "panel_ids": [
+              "page_000002_panel_002"
+            ],
+            "confidence": 0.9812054121217062
+          },
+          {
+            "event_id": "event_0009",
+            "text": "NARRATOR:",
+            "original_text": "NARRATOR:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              3
+            ],
+            "source_text_ids": [
+              "page_000003_text_001"
+            ],
+            "panel_ids": [
+              "page_000003_panel_001"
+            ],
+            "confidence": 0.9870111346244812
+          },
+          {
+            "event_id": "event_0010",
+            "text": "Mira pointed toward the rope beside the ferry.",
+            "original_text": "Mira pointed toward the rope beside the ferry.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              3
+            ],
+            "source_text_ids": [
+              "page_000003_text_002"
+            ],
+            "panel_ids": [
+              "page_000003_panel_001"
+            ],
+            "confidence": 0.9889431751292684
+          },
+          {
+            "event_id": "event_0011",
+            "text": "MIRA:",
+            "original_text": "MIRA:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              3
+            ],
+            "source_text_ids": [
+              "page_000003_text_003"
+            ],
+            "panel_ids": [
+              "page_000003_panel_002"
+            ],
+            "confidence": 0.9815110087394714
+          },
+          {
+            "event_id": "event_0012",
+            "text": "Jon, hold this rope while I bring Eli aboard.",
+            "original_text": "Jon, hold this rope while I bring Eli aboard.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              3
+            ],
+            "source_text_ids": [
+              "page_000003_text_004"
+            ],
+            "panel_ids": [
+              "page_000003_panel_002"
+            ],
+            "confidence": 0.9947284976641337
+          },
+          {
+            "event_id": "event_0013",
+            "text": "JON:",
+            "original_text": "JON:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              4
+            ],
+            "source_text_ids": [
+              "page_000004_text_001"
+            ],
+            "panel_ids": [
+              "page_000004_panel_001"
+            ],
+            "confidence": 0.9928345233201981
+          },
+          {
+            "event_id": "event_0014",
+            "text": "I have it. Keep your feet away from the edge.",
+            "original_text": "I have it. Keep your feet away from the edge.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              4
+            ],
+            "source_text_ids": [
+              "page_000004_text_002"
+            ],
+            "panel_ids": [
+              "page_000004_panel_001"
+            ],
+            "confidence": 0.9849155227343241
+          },
+          {
+            "event_id": "event_0015",
+            "text": "ELI:",
+            "original_text": "ELI:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              4
+            ],
+            "source_text_ids": [
+              "page_000004_text_003"
+            ],
+            "panel_ids": [
+              "page_000004_panel_002"
+            ],
+            "confidence": 0.9564984291791916
+          },
+          {
+            "event_id": "event_0016",
+            "text": "I am afraid, but I will follow your voice.",
+            "original_text": "I am afraid, but I will follow your voice.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              4
+            ],
+            "source_text_ids": [
+              "page_000004_text_004"
+            ],
+            "panel_ids": [
+              "page_000004_panel_002"
+            ],
+            "confidence": 0.992556760708491
+          },
+          {
+            "event_id": "event_0017",
+            "text": "NARRATOR:",
+            "original_text": "NARRATOR:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              5
+            ],
+            "source_text_ids": [
+              "page_000005_text_001"
+            ],
+            "panel_ids": [
+              "page_000005_panel_001"
+            ],
+            "confidence": 0.9886045588387383
+          },
+          {
+            "event_id": "event_0018",
+            "text": "The three friends climbed into the wooden boat.",
+            "original_text": "The three friends climbed into the wooden boat.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              5
+            ],
+            "source_text_ids": [
+              "page_000005_text_002"
+            ],
+            "panel_ids": [
+              "page_000005_panel_001"
+            ],
+            "confidence": 0.9788919382906974
+          },
+          {
+            "event_id": "event_0019",
+            "text": "MIRA:",
+            "original_text": "MIRA:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              5
+            ],
+            "source_text_ids": [
+              "page_000005_text_003"
+            ],
+            "panel_ids": [
+              "page_000005_panel_002"
+            ],
+            "confidence": 0.9669756770133973
+          },
+          {
+            "event_id": "event_0020",
+            "text": "Stay together. We can pull ourselves across.",
+            "original_text": "Stay together. We can pull ourselves across.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              5
+            ],
+            "source_text_ids": [
+              "page_000005_text_004"
+            ],
+            "panel_ids": [
+              "page_000005_panel_002"
+            ],
+            "confidence": 0.9898821968923915
+          },
+          {
+            "event_id": "event_0021",
+            "text": "JON:",
+            "original_text": "JON:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              6
+            ],
+            "source_text_ids": [
+              "page_000006_text_001"
+            ],
+            "panel_ids": [
+              "page_000006_panel_001"
+            ],
+            "confidence": 0.9922201186418533
+          },
+          {
+            "event_id": "event_0022",
+            "text": "The rope is caught. I cannot move it.",
+            "original_text": "The rope is caught. I cannot move it.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              6
+            ],
+            "source_text_ids": [
+              "page_000006_text_002"
+            ],
+            "panel_ids": [
+              "page_000006_panel_001"
+            ],
+            "confidence": 0.9924651174931913
+          },
+          {
+            "event_id": "event_0023",
+            "text": "ELI:",
+            "original_text": "ELI:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              6
+            ],
+            "source_text_ids": [
+              "page_000006_text_003"
+            ],
+            "panel_ids": [
+              "page_000006_panel_002"
+            ],
+            "confidence": 0.9337758719921112
+          },
+          {
+            "event_id": "event_0024",
+            "text": "There is a knot beneath your hand. Loosen it.",
+            "original_text": "There is a knot beneath your hand. Loosen it.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              6
+            ],
+            "source_text_ids": [
+              "page_000006_text_004"
+            ],
+            "panel_ids": [
+              "page_000006_panel_002"
+            ],
+            "confidence": 0.9928527315457661
+          },
+          {
+            "event_id": "event_0025",
+            "text": "NARRATOR:",
+            "original_text": "NARRATOR:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              7
+            ],
+            "source_text_ids": [
+              "page_000007_text_001"
+            ],
+            "panel_ids": [
+              "page_000007_panel_001"
+            ],
+            "confidence": 0.9888243145412869
+          },
+          {
+            "event_id": "event_0026",
+            "text": "Jon loosened the knot and the ferry moved.",
+            "original_text": "Jon loosened the knot and the ferry moved.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              7
+            ],
+            "source_text_ids": [
+              "page_000007_text_002"
+            ],
+            "panel_ids": [
+              "page_000007_panel_001"
+            ],
+            "confidence": 0.9913798925422487
+          },
+          {
+            "event_id": "event_0027",
+            "text": ":Nor",
+            "original_text": ":Nor",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              7
+            ],
+            "source_text_ids": [
+              "page_000007_text_003"
+            ],
+            "panel_ids": [
+              "page_000007_panel_002"
+            ],
+            "confidence": 0.8368387222290039
+          },
+          {
+            "event_id": "event_0028",
+            "text": "You saw it, Eli. You helped us reach the shore.",
+            "original_text": "You saw it, Eli. You helped us reach the shore.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              7
+            ],
+            "source_text_ids": [
+              "page_000007_text_004"
+            ],
+            "panel_ids": [
+              "page_000007_panel_002"
+            ],
+            "confidence": 0.9777669475433675
+          },
+          {
+            "event_id": "event_0029",
+            "text": "ELI:",
+            "original_text": "ELI:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              8
+            ],
+            "source_text_ids": [
+              "page_000008_text_001"
+            ],
+            "panel_ids": [
+              "page_000008_panel_001"
+            ],
+            "confidence": 0.9368295669555664
+          },
+          {
+            "event_id": "event_0030",
+            "text": "I was still afraid. I just kept looking.",
+            "original_text": "I was still afraid. I just kept looking.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              8
+            ],
+            "source_text_ids": [
+              "page_000008_text_002"
+            ],
+            "panel_ids": [
+              "page_000008_panel_001"
+            ],
+            "confidence": 0.9956450492143631
+          },
+          {
+            "event_id": "event_0031",
+            "text": "NARRATOR:",
+            "original_text": "NARRATOR:",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              8
+            ],
+            "source_text_ids": [
+              "page_000008_text_003"
+            ],
+            "panel_ids": [
+              "page_000008_panel_002"
+            ],
+            "confidence": 0.9894924230045743
+          },
+          {
+            "event_id": "event_0032",
+            "text": "At sunrise, the friends stepped onto dry land.",
+            "original_text": "At sunrise, the friends stepped onto dry land.",
+            "kind": "unresolved_text",
+            "speaker_id": "narrator",
+            "source_pages": [
+              8
+            ],
+            "source_text_ids": [
+              "page_000008_text_004"
+            ],
+            "panel_ids": [
+              "page_000008_panel_002"
+            ],
+            "confidence": 0.9895114807978921
+          }
+        ],
+        "characters": [],
+        "scenes": [
+          {
+            "scene_id": "scene_0001",
+            "event_ids": [
+              "event_0001"
+            ],
+            "source_pages": [
+              1
+            ],
+            "panel_ids": [
+              "page_000001_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0002",
+            "event_ids": [
+              "event_0002"
+            ],
+            "source_pages": [
+              1
+            ],
+            "panel_ids": [
+              "page_000001_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0003",
+            "event_ids": [
+              "event_0003"
+            ],
+            "source_pages": [
+              1
+            ],
+            "panel_ids": [
+              "page_000001_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0004",
+            "event_ids": [
+              "event_0004"
+            ],
+            "source_pages": [
+              1
+            ],
+            "panel_ids": [
+              "page_000001_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0005",
+            "event_ids": [
+              "event_0005"
+            ],
+            "source_pages": [
+              2
+            ],
+            "panel_ids": [
+              "page_000002_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0006",
+            "event_ids": [
+              "event_0006"
+            ],
+            "source_pages": [
+              2
+            ],
+            "panel_ids": [
+              "page_000002_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0007",
+            "event_ids": [
+              "event_0007"
+            ],
+            "source_pages": [
+              2
+            ],
+            "panel_ids": [
+              "page_000002_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0008",
+            "event_ids": [
+              "event_0008"
+            ],
+            "source_pages": [
+              2
+            ],
+            "panel_ids": [
+              "page_000002_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0009",
+            "event_ids": [
+              "event_0009"
+            ],
+            "source_pages": [
+              3
+            ],
+            "panel_ids": [
+              "page_000003_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0010",
+            "event_ids": [
+              "event_0010"
+            ],
+            "source_pages": [
+              3
+            ],
+            "panel_ids": [
+              "page_000003_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0011",
+            "event_ids": [
+              "event_0011"
+            ],
+            "source_pages": [
+              3
+            ],
+            "panel_ids": [
+              "page_000003_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0012",
+            "event_ids": [
+              "event_0012"
+            ],
+            "source_pages": [
+              3
+            ],
+            "panel_ids": [
+              "page_000003_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0013",
+            "event_ids": [
+              "event_0013"
+            ],
+            "source_pages": [
+              4
+            ],
+            "panel_ids": [
+              "page_000004_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0014",
+            "event_ids": [
+              "event_0014"
+            ],
+            "source_pages": [
+              4
+            ],
+            "panel_ids": [
+              "page_000004_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0015",
+            "event_ids": [
+              "event_0015"
+            ],
+            "source_pages": [
+              4
+            ],
+            "panel_ids": [
+              "page_000004_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0016",
+            "event_ids": [
+              "event_0016"
+            ],
+            "source_pages": [
+              4
+            ],
+            "panel_ids": [
+              "page_000004_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0017",
+            "event_ids": [
+              "event_0017"
+            ],
+            "source_pages": [
+              5
+            ],
+            "panel_ids": [
+              "page_000005_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0018",
+            "event_ids": [
+              "event_0018"
+            ],
+            "source_pages": [
+              5
+            ],
+            "panel_ids": [
+              "page_000005_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0019",
+            "event_ids": [
+              "event_0019"
+            ],
+            "source_pages": [
+              5
+            ],
+            "panel_ids": [
+              "page_000005_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0020",
+            "event_ids": [
+              "event_0020"
+            ],
+            "source_pages": [
+              5
+            ],
+            "panel_ids": [
+              "page_000005_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0021",
+            "event_ids": [
+              "event_0021"
+            ],
+            "source_pages": [
+              6
+            ],
+            "panel_ids": [
+              "page_000006_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0022",
+            "event_ids": [
+              "event_0022"
+            ],
+            "source_pages": [
+              6
+            ],
+            "panel_ids": [
+              "page_000006_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0023",
+            "event_ids": [
+              "event_0023"
+            ],
+            "source_pages": [
+              6
+            ],
+            "panel_ids": [
+              "page_000006_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0024",
+            "event_ids": [
+              "event_0024"
+            ],
+            "source_pages": [
+              6
+            ],
+            "panel_ids": [
+              "page_000006_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0025",
+            "event_ids": [
+              "event_0025"
+            ],
+            "source_pages": [
+              7
+            ],
+            "panel_ids": [
+              "page_000007_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0026",
+            "event_ids": [
+              "event_0026"
+            ],
+            "source_pages": [
+              7
+            ],
+            "panel_ids": [
+              "page_000007_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0027",
+            "event_ids": [
+              "event_0027"
+            ],
+            "source_pages": [
+              7
+            ],
+            "panel_ids": [
+              "page_000007_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0028",
+            "event_ids": [
+              "event_0028"
+            ],
+            "source_pages": [
+              7
+            ],
+            "panel_ids": [
+              "page_000007_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0029",
+            "event_ids": [
+              "event_0029"
+            ],
+            "source_pages": [
+              8
+            ],
+            "panel_ids": [
+              "page_000008_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0030",
+            "event_ids": [
+              "event_0030"
+            ],
+            "source_pages": [
+              8
+            ],
+            "panel_ids": [
+              "page_000008_panel_001"
+            ]
+          },
+          {
+            "scene_id": "scene_0031",
+            "event_ids": [
+              "event_0031"
+            ],
+            "source_pages": [
+              8
+            ],
+            "panel_ids": [
+              "page_000008_panel_002"
+            ]
+          },
+          {
+            "scene_id": "scene_0032",
+            "event_ids": [
+              "event_0032"
+            ],
+            "source_pages": [
+              8
+            ],
+            "panel_ids": [
+              "page_000008_panel_002"
+            ]
+          }
+        ],
+        "summaries": [],
+        "uncertainties": [
+          {
+            "text_id": "page_000001_text_001",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000001_text_002",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000001_text_003",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000001_text_004",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000002_text_001",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000002_text_002",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000002_text_003",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000002_text_004",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000003_text_001",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000003_text_002",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000003_text_003",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000003_text_004",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000004_text_001",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000004_text_002",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000004_text_003",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000004_text_004",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000005_text_001",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000005_text_002",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000005_text_003",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000005_text_004",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000006_text_001",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000006_text_002",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000006_text_003",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000006_text_004",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000007_text_001",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000007_text_002",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000007_text_003",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000007_text_004",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000008_text_001",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000008_text_002",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000008_text_003",
+            "reason": "Speaker and text role unresolved"
+          },
+          {
+            "text_id": "page_000008_text_004",
+            "reason": "Speaker and text role unresolved"
+          }
+        ],
+        "source_text_count": 32
+      },
+      "artifacts": {
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\analyzing_def390a587f2\\characters.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\analyzing_def390a587f2\\events.json": "1f37df29cd8b16655697f5d8373537d5389c82188831c152b9a5d6cb4f45bea4",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\analyzing_def390a587f2\\scenes.json": "88579b1b5d3cd2e44731964dc0823e480444835d1584d727a65cefea7fc2b2b8",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\analyzing_def390a587f2\\story_context.json": "75fd9abd2385544698d5c4fd24b0e467e687a03941957bc5ebec473f9c95bfa0",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\analyzing_def390a587f2\\story_summary.json": "ce2016a84f3313f89b70923665c23fca382b844ebc310f4f9538a7d72d9a09ea",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\analyzing_def390a587f2\\uncertainty_report.json": "84126fc730a70576eb82a553235ec8c929978817803e8df92834c7b21199af48"
+      },
+      "seconds": 0.22386649996042252,
+      "status": "COMPLETED"
+    },
+    "SCRIPTING": {
+      "key": "424322b4c8768c41ddfc2568928d9058974bcd060ace529cf135a257b9fc4ade",
+      "result": {
+        "segments": [
+          {
+            "segment_id": "seg_0001",
+            "scene_id": "scene_0001",
+            "speaker_id": "narrator",
+            "text": "NARRATOR:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              1
+            ],
+            "source_text_ids": [
+              "page_000001_text_001"
+            ],
+            "panel_ids": [
+              "page_000001_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0002",
+            "scene_id": "scene_0002",
+            "speaker_id": "narrator",
+            "text": "Before sunrise, three friends reached the river.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 2.8,
+            "source_pages": [
+              1
+            ],
+            "source_text_ids": [
+              "page_000001_text_002"
+            ],
+            "panel_ids": [
+              "page_000001_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0003",
+            "scene_id": "scene_0003",
+            "speaker_id": "narrator",
+            "text": "MIRA:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              1
+            ],
+            "source_text_ids": [
+              "page_000001_text_003"
+            ],
+            "panel_ids": [
+              "page_000001_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0004",
+            "scene_id": "scene_0004",
+            "speaker_id": "narrator",
+            "text": "The bridge is broken. We must find another way.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.6,
+            "source_pages": [
+              1
+            ],
+            "source_text_ids": [
+              "page_000001_text_004"
+            ],
+            "panel_ids": [
+              "page_000001_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0005",
+            "scene_id": "scene_0005",
+            "speaker_id": "narrator",
+            "text": "JON:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              2
+            ],
+            "source_text_ids": [
+              "page_000002_text_001"
+            ],
+            "panel_ids": [
+              "page_000002_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0006",
+            "scene_id": "scene_0006",
+            "speaker_id": "narrator",
+            "text": "The old ferry is still tied beside the tower.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.6,
+            "source_pages": [
+              2
+            ],
+            "source_text_ids": [
+              "page_000002_text_002"
+            ],
+            "panel_ids": [
+              "page_000002_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0007",
+            "scene_id": "scene_0007",
+            "speaker_id": "narrator",
+            "text": "ELI:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              2
+            ],
+            "source_text_ids": [
+              "page_000002_text_003"
+            ],
+            "panel_ids": [
+              "page_000002_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0008",
+            "scene_id": "scene_0008",
+            "speaker_id": "narrator",
+            "text": "Wait. The water is rising around the steps.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.2,
+            "source_pages": [
+              2
+            ],
+            "source_text_ids": [
+              "page_000002_text_004"
+            ],
+            "panel_ids": [
+              "page_000002_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0009",
+            "scene_id": "scene_0009",
+            "speaker_id": "narrator",
+            "text": "NARRATOR:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              3
+            ],
+            "source_text_ids": [
+              "page_000003_text_001"
+            ],
+            "panel_ids": [
+              "page_000003_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0010",
+            "scene_id": "scene_0010",
+            "speaker_id": "narrator",
+            "text": "Mira pointed toward the rope beside the ferry.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.2,
+            "source_pages": [
+              3
+            ],
+            "source_text_ids": [
+              "page_000003_text_002"
+            ],
+            "panel_ids": [
+              "page_000003_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0011",
+            "scene_id": "scene_0011",
+            "speaker_id": "narrator",
+            "text": "MIRA:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              3
+            ],
+            "source_text_ids": [
+              "page_000003_text_003"
+            ],
+            "panel_ids": [
+              "page_000003_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0012",
+            "scene_id": "scene_0012",
+            "speaker_id": "narrator",
+            "text": "Jon, hold this rope while I bring Eli aboard.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.6,
+            "source_pages": [
+              3
+            ],
+            "source_text_ids": [
+              "page_000003_text_004"
+            ],
+            "panel_ids": [
+              "page_000003_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0013",
+            "scene_id": "scene_0013",
+            "speaker_id": "narrator",
+            "text": "JON:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              4
+            ],
+            "source_text_ids": [
+              "page_000004_text_001"
+            ],
+            "panel_ids": [
+              "page_000004_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0014",
+            "scene_id": "scene_0014",
+            "speaker_id": "narrator",
+            "text": "I have it. Keep your feet away from the edge.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 4.0,
+            "source_pages": [
+              4
+            ],
+            "source_text_ids": [
+              "page_000004_text_002"
+            ],
+            "panel_ids": [
+              "page_000004_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0015",
+            "scene_id": "scene_0015",
+            "speaker_id": "narrator",
+            "text": "ELI:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              4
+            ],
+            "source_text_ids": [
+              "page_000004_text_003"
+            ],
+            "panel_ids": [
+              "page_000004_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0016",
+            "scene_id": "scene_0016",
+            "speaker_id": "narrator",
+            "text": "I am afraid, but I will follow your voice.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.6,
+            "source_pages": [
+              4
+            ],
+            "source_text_ids": [
+              "page_000004_text_004"
+            ],
+            "panel_ids": [
+              "page_000004_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0017",
+            "scene_id": "scene_0017",
+            "speaker_id": "narrator",
+            "text": "NARRATOR:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              5
+            ],
+            "source_text_ids": [
+              "page_000005_text_001"
+            ],
+            "panel_ids": [
+              "page_000005_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0018",
+            "scene_id": "scene_0018",
+            "speaker_id": "narrator",
+            "text": "The three friends climbed into the wooden boat.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.2,
+            "source_pages": [
+              5
+            ],
+            "source_text_ids": [
+              "page_000005_text_002"
+            ],
+            "panel_ids": [
+              "page_000005_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0019",
+            "scene_id": "scene_0019",
+            "speaker_id": "narrator",
+            "text": "MIRA:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              5
+            ],
+            "source_text_ids": [
+              "page_000005_text_003"
+            ],
+            "panel_ids": [
+              "page_000005_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0020",
+            "scene_id": "scene_0020",
+            "speaker_id": "narrator",
+            "text": "Stay together. We can pull ourselves across.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 2.8,
+            "source_pages": [
+              5
+            ],
+            "source_text_ids": [
+              "page_000005_text_004"
+            ],
+            "panel_ids": [
+              "page_000005_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0021",
+            "scene_id": "scene_0021",
+            "speaker_id": "narrator",
+            "text": "JON:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              6
+            ],
+            "source_text_ids": [
+              "page_000006_text_001"
+            ],
+            "panel_ids": [
+              "page_000006_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0022",
+            "scene_id": "scene_0022",
+            "speaker_id": "narrator",
+            "text": "The rope is caught. I cannot move it.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.2,
+            "source_pages": [
+              6
+            ],
+            "source_text_ids": [
+              "page_000006_text_002"
+            ],
+            "panel_ids": [
+              "page_000006_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0023",
+            "scene_id": "scene_0023",
+            "speaker_id": "narrator",
+            "text": "ELI:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              6
+            ],
+            "source_text_ids": [
+              "page_000006_text_003"
+            ],
+            "panel_ids": [
+              "page_000006_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0024",
+            "scene_id": "scene_0024",
+            "speaker_id": "narrator",
+            "text": "There is a knot beneath your hand. Loosen it.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.6,
+            "source_pages": [
+              6
+            ],
+            "source_text_ids": [
+              "page_000006_text_004"
+            ],
+            "panel_ids": [
+              "page_000006_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0025",
+            "scene_id": "scene_0025",
+            "speaker_id": "narrator",
+            "text": "NARRATOR:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              7
+            ],
+            "source_text_ids": [
+              "page_000007_text_001"
+            ],
+            "panel_ids": [
+              "page_000007_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0026",
+            "scene_id": "scene_0026",
+            "speaker_id": "narrator",
+            "text": "Jon loosened the knot and the ferry moved.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.2,
+            "source_pages": [
+              7
+            ],
+            "source_text_ids": [
+              "page_000007_text_002"
+            ],
+            "panel_ids": [
+              "page_000007_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0027",
+            "scene_id": "scene_0027",
+            "speaker_id": "narrator",
+            "text": ":Nor",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              7
+            ],
+            "source_text_ids": [
+              "page_000007_text_003"
+            ],
+            "panel_ids": [
+              "page_000007_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0028",
+            "scene_id": "scene_0028",
+            "speaker_id": "narrator",
+            "text": "You saw it, Eli. You helped us reach the shore.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 4.0,
+            "source_pages": [
+              7
+            ],
+            "source_text_ids": [
+              "page_000007_text_004"
+            ],
+            "panel_ids": [
+              "page_000007_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0029",
+            "scene_id": "scene_0029",
+            "speaker_id": "narrator",
+            "text": "ELI:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              8
+            ],
+            "source_text_ids": [
+              "page_000008_text_001"
+            ],
+            "panel_ids": [
+              "page_000008_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0030",
+            "scene_id": "scene_0030",
+            "speaker_id": "narrator",
+            "text": "I was still afraid. I just kept looking.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.2,
+            "source_pages": [
+              8
+            ],
+            "source_text_ids": [
+              "page_000008_text_002"
+            ],
+            "panel_ids": [
+              "page_000008_panel_001"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0031",
+            "scene_id": "scene_0031",
+            "speaker_id": "narrator",
+            "text": "NARRATOR:",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 0.4,
+            "source_pages": [
+              8
+            ],
+            "source_text_ids": [
+              "page_000008_text_003"
+            ],
+            "panel_ids": [
+              "page_000008_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          },
+          {
+            "segment_id": "seg_0032",
+            "scene_id": "scene_0032",
+            "speaker_id": "narrator",
+            "text": "At sunrise, the friends stepped onto dry land.",
+            "kind": "unresolved_text",
+            "emotion": "neutral",
+            "delivery": "calm",
+            "estimated_duration": 3.2,
+            "source_pages": [
+              8
+            ],
+            "source_text_ids": [
+              "page_000008_text_004"
+            ],
+            "panel_ids": [
+              "page_000008_panel_002"
+            ],
+            "voice_provider": "kokoro",
+            "voice_id": "bm_fable"
+          }
+        ],
+        "speakers": {
+          "narrator": {
+            "speaker_id": "narrator",
+            "display_name": "Narrator",
+            "provider": "kokoro",
+            "voice_id": "bm_fable",
+            "language": "en-gb",
+            "speed": 0.95,
+            "delivery": "calm",
+            "pitch": null
+          }
+        },
+        "quality": {
+          "source_events": 32,
+          "segments": 32,
+          "omitted_dialogue": 0,
+          "duplicate_texts": 11,
+          "mode": "source-faithful assembly",
+          "editorial_review_required": true,
+          "limitations": [
+            "Narrative pacing and emotional suitability require audition and review."
+          ]
+        }
+      },
+      "artifacts": {
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\scripting_424322b4c876\\final_script.json": "415850b52d5731c95e5217f70dcb4f93f04f41b730a10d35bfb0f0de3d029c02",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\scripting_424322b4c876\\final_script.txt": "0c0eb88e7ca952a5b69d727bd5a0eab0a5338d4a1a59aa34b254c5912974ac77",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\scripting_424322b4c876\\script_quality_report.json": "571f90d5e49b5ffa91f854954f96083462da801913db18a1dca47eb041fb35d0",
+        "C:\\Users\\My PC\\Documents\\ChatGPT\\Manhaw\\manhwa-video-engine\\projects\\project_cae70dc8459946b480e81f7f237b30af\\production\\1\\scripting_424322b4c876\\speaker_assignments.json": "52ab0a1f09640f68b2bae9622c1c14102addaf72e7938cee98c8366bc57307c3"
+      },
+      "seconds": 0.13904370000818744,
+      "status": "COMPLETED"
+    },
+    "failure": {
+      "error": "[Errno 2] No such file or directory: 'C:\\\\Users\\\\My PC\\\\Documents\\\\ChatGPT\\\\Manhaw\\\\manhwa-video-engine\\\\models\\\\kokoro\\\\kokoro-v1.0.onnx'",
+      "type": "FileNotFoundError"
+    }
+  }
+}

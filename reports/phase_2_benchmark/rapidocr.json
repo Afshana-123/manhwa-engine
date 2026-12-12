@@ -1,0 +1,77 @@
+{
+  "provider": "rapidocr-onnxruntime",
+  "elapsed_seconds": 7.463363299961202,
+  "expected": [
+    "MIRA: The bridge is broken.",
+    "JON: We can cross before sunrise.",
+    "ELI: Wait. I can hear the river."
+  ],
+  "regions": [
+    {
+      "polygon": [
+        [
+          49.0,
+          102.0
+        ],
+        [
+          450.0,
+          104.0
+        ],
+        [
+          450.0,
+          136.0
+        ],
+        [
+          49.0,
+          134.0
+        ]
+      ],
+      "text": "MIRA: The bridge is broken.",
+      "confidence": 0.9866035536483482
+    },
+    {
+      "polygon": [
+        [
+          49.0,
+          352.0
+        ],
+        [
+          550.0,
+          354.0
+        ],
+        [
+          550.0,
+          384.0
+        ],
+        [
+          49.0,
+          382.0
+        ]
+      ],
+      "text": "JON: We can cross before sunrise.",
+      "confidence": 0.9970350048758767
+    },
+    {
+      "polygon": [
+        [
+          52.0,
+          604.0
+        ],
+        [
+          477.0,
+          604.0
+        ],
+        [
+          477.0,
+          634.0
+        ],
+        [
+          52.0,
+          634.0
+        ]
+      ],
+      "text": "ELl: Wait. I can hear the river.",
+      "confidence": 0.9740400966256857
+    }
+  ]
+}

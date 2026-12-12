@@ -1,0 +1,10 @@
+{
+  "speaker_id": "narrator",
+  "display_name": "Narrator",
+  "provider": "windows",
+  "voice_id": "Microsoft David Desktop",
+  "language": "en-us",
+  "speed": 0.95,
+  "delivery": "storytelling",
+  "pitch": null
+}

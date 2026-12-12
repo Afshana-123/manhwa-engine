@@ -124,7 +124,7 @@ def test_api(tmp_path: Path, monkeypatch):
         assert client.get("/system/info").json()["logical_cpus"] > 0
         response = client.get("/system/diagnostics")
         assert response.status_code == 200
-        assert response.json()["database"]["revision"] == "0001"
+        assert response.json()["database"]["revision"] == "0002"
         assert response.json()["ollama"]["status"] == "unavailable"
         assert client.get("/projects").json() == []
         assert "/health" in client.get("/openapi.json").json()["paths"]

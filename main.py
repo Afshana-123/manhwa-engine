@@ -10,12 +10,18 @@ from sqlalchemy.exc import SQLAlchemyError
 from app.core.config import load_settings
 from app.core.diagnostics import database_revision, diagnostics, system_info
 from app.core.runtime import startup
+from app.engines.source.cli import add_import_command, execute_import
+from app.orchestrator.cli import add_production_commands, execute_production
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Manhwa video production foundation")
     parser.add_argument("--project-config", type=Path, help="Optional project YAML overlay")
-    parser.add_argument("command", choices=("doctor", "info", "config-check", "db-check"))
+    commands = parser.add_subparsers(dest="command", required=True)
+    for name in ("doctor", "info", "config-check", "db-check"):
+        commands.add_parser(name)
+    add_import_command(commands)
+    add_production_commands(commands)
     args = parser.parse_args(argv)
     try:
         if args.command == "config-check":
@@ -25,7 +31,11 @@ def main(argv: list[str] | None = None) -> int:
             result = system_info(Path.cwd())
         else:
             with startup(project_config=args.project_config) as runtime:
-                if args.command == "doctor":
+                if args.command in {"produce", "status", "resume", "report"}:
+                    result = execute_production(runtime, args)
+                elif args.command == "import":
+                    result = execute_import(runtime, args)
+                elif args.command == "doctor":
                     result = diagnostics(runtime.settings, runtime.paths, runtime.engine)
                 else:
                     result = {"database": "ok", "revision": database_revision(runtime.engine)}
@@ -36,7 +46,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{args.command} failed: {type(exc).__name__}{detail}", file=sys.stderr)
         return 1
     print(json.dumps(result, indent=2))
-    return 0
+    return 1 if result.get("status") == "failed" else 0
 
 
 if __name__ == "__main__":

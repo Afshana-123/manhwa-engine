@@ -1,0 +1,45 @@
+[
+  {
+    "speaker_id": "character_mira",
+    "name": "MIRA",
+    "aliases": [],
+    "description": "Name explicitly present in OCR text",
+    "first_appearance": 1,
+    "dialogue_references": [
+      "page_000001_text_003",
+      "page_000003_text_003",
+      "page_000005_text_003"
+    ],
+    "relationships": [],
+    "identity_confidence": "text_label_only"
+  },
+  {
+    "speaker_id": "character_jon",
+    "name": "JON",
+    "aliases": [],
+    "description": "Name explicitly present in OCR text",
+    "first_appearance": 2,
+    "dialogue_references": [
+      "page_000002_text_001",
+      "page_000004_text_001",
+      "page_000006_text_001"
+    ],
+    "relationships": [],
+    "identity_confidence": "text_label_only"
+  },
+  {
+    "speaker_id": "character_eli",
+    "name": "ELI",
+    "aliases": [],
+    "description": "Name explicitly present in OCR text",
+    "first_appearance": 2,
+    "dialogue_references": [
+      "page_000002_text_003",
+      "page_000004_text_003",
+      "page_000006_text_003",
+      "page_000008_text_001"
+    ],
+    "relationships": [],
+    "identity_confidence": "text_label_only"
+  }
+]

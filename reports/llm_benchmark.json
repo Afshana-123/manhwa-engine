@@ -1,0 +1,15 @@
+{
+  "response": {
+    "summary": "The bridge is broken.",
+    "supporting_event_ids": [
+      "event_0001"
+    ]
+  },
+  "seconds": 9.232892200001515,
+  "metrics": {
+    "total_duration": 8681651000,
+    "load_duration": 5887486700,
+    "eval_count": 28,
+    "eval_duration": 1928352000
+  }
+}

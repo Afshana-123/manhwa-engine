@@ -1,0 +1,23 @@
+{
+  "full_decode_passed": true,
+  "duration_seconds": 63.943555,
+  "sample_rate": 22050,
+  "audio_peak": 0.62799072265625,
+  "audio_rms": 0.06687828665855756,
+  "voice_ids": [
+    "Microsoft David Desktop"
+  ],
+  "speakers": [
+    "narrator"
+  ],
+  "speech_assets": 19,
+  "stage_seconds": {
+    "PROCESSING": 50.36926579999272,
+    "ANALYZING": 0.15139400004409254,
+    "SCRIPTING": 0.12751449999632314,
+    "GENERATING_VOICES": 19.321134599973448,
+    "COMPOSING_SLIDESHOW": 13.303922699997202,
+    "MIXING_AUDIO": 0.09313940000720322,
+    "RENDERING": 32.945310699986294
+  }
+}

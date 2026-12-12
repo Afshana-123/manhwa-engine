@@ -1,0 +1,28 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,44,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,2,1,2,90,90,48,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:03.51,Default,,0,0,0,,Before sunrise, three friends reached the river.
+Dialogue: 0,0:00:03.51,0:00:05.93,Default,,0,0,0,,Mira saw that the bridge was broken.
+Dialogue: 0,0:00:05.93,0:00:08.36,Default,,0,0,0,,The friends would have to find another way.
+Dialogue: 0,0:00:08.36,0:00:12.51,Default,,0,0,0,,Jon pointed out that the old ferry was still tied beside\Nthe tower.
+Dialogue: 0,0:00:12.51,0:00:16.66,Default,,0,0,0,,Eli urged the others to wait as the water rose around the\Nsteps.
+Dialogue: 0,0:00:16.66,0:00:19.49,Default,,0,0,0,,Mira pointed toward the rope beside the ferry.
+Dialogue: 0,0:00:19.49,0:00:23.29,Default,,0,0,0,,Mira asked Jon to hold the rope while they brought Eli\Naboard.
+Dialogue: 0,0:00:23.29,0:00:28.39,Default,,0,0,0,,Jon confirmed that they had the rope and warned the others\Nto keep their feet away from the edge.
+Dialogue: 0,0:00:28.39,0:00:33.23,Default,,0,0,0,,Eli admitted being afraid, but promised to follow the\Nvoice guiding them.
+Dialogue: 0,0:00:33.23,0:00:35.96,Default,,0,0,0,,The three friends climbed into the wooden boat.
+Dialogue: 0,0:00:35.96,0:00:38.59,Default,,0,0,0,,Mira urged everyone to stay together.
+Dialogue: 0,0:00:38.59,0:00:40.74,Default,,0,0,0,,They could pull themselves across.
+Dialogue: 0,0:00:40.74,0:00:44.05,Default,,0,0,0,,The rope was caught, and Jon could not move it.
+Dialogue: 0,0:00:44.05,0:00:48.64,Default,,0,0,0,,Eli spotted a knot beneath the hand holding the rope and\Nurged that it be loosened.
+Dialogue: 0,0:00:48.64,0:00:51.10,Default,,0,0,0,,Jon loosened the knot and the ferry moved.
+Dialogue: 0,0:00:51.10,0:00:55.45,Default,,0,0,0,,Jon told Eli that they had spotted the problem and helped\Nthe friends reach the shore.
+Dialogue: 0,0:00:55.45,0:00:58.23,Default,,0,0,0,,Eli admitted that they had still been afraid.
+Dialogue: 0,0:00:58.23,0:01:00.24,Default,,0,0,0,,They had simply kept looking.
+Dialogue: 0,0:01:00.24,0:01:03.83,Default,,0,0,0,,At sunrise, the friends stepped onto dry land.
